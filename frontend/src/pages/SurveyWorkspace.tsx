@@ -1,4 +1,4 @@
-import { useDeferredValue, useEffect, useRef, useState, startTransition } from "react";
+import { useEffect, useRef, useState, startTransition } from "react";
 import { useMutation, useQuery, useQueryClient } from "@tanstack/react-query";
 import {
   AlertTriangle,
@@ -46,6 +46,7 @@ import {
 } from "../services/api";
 import type { Defect, LatLng, RoutePlanResponse, RouteSearchResult, SurveyRun, SurveyStatus } from "../types";
 import { formatDateTime, titleize } from "../utils/format";
+import { useDebounce } from "../utils/useDebounce";
 
 
 function stepFromSurvey(survey?: SurveyRun | null): number {
@@ -191,31 +192,54 @@ function AnalysisStep({
   const [wsActive, setWsActive] = useState(false);
   const [liveFrameCount, setLiveFrameCount] = useState(0);
   const currentObjectUrlRef = useRef<string | null>(null);
+  const wsRef = useRef<WebSocket | null>(null);
+  const reconnectTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
 
   useEffect(() => {
     if (!surveyId || isCompleted) return;
 
+    let stopped = false;
     const apiBase = (import.meta.env.VITE_API_BASE_URL as string | undefined) ?? "http://localhost:8000/api";
     const wsUrl = `${apiBase.replace(/^http/, "ws")}/surveys/${surveyId}/live-frames`;
-    const ws = new WebSocket(wsUrl);
-    ws.binaryType = "arraybuffer";
 
-    ws.onopen = () => setWsActive(true);
+    function connect() {
+      if (stopped) return;
+      const ws = new WebSocket(wsUrl);
+      ws.binaryType = "arraybuffer";
+      wsRef.current = ws;
 
-    ws.onmessage = (event: MessageEvent<ArrayBuffer>) => {
-      const blob = new Blob([event.data], { type: "image/jpeg" });
-      const url = URL.createObjectURL(blob);
-      if (currentObjectUrlRef.current) URL.revokeObjectURL(currentObjectUrlRef.current);
-      currentObjectUrlRef.current = url;
-      setLiveFrameSrc(url);
-      setLiveFrameCount((c) => c + 1);
-    };
+      ws.onopen = () => { if (!stopped) setWsActive(true); };
 
-    ws.onclose = () => setWsActive(false);
-    ws.onerror = () => setWsActive(false);
+      ws.onmessage = (event: MessageEvent<ArrayBuffer>) => {
+        if (stopped) return;
+        const blob = new Blob([event.data], { type: "image/jpeg" });
+        const url = URL.createObjectURL(blob);
+        if (currentObjectUrlRef.current) URL.revokeObjectURL(currentObjectUrlRef.current);
+        currentObjectUrlRef.current = url;
+        setLiveFrameSrc(url);
+        setLiveFrameCount((c) => c + 1);
+      };
+
+      ws.onclose = (evt) => {
+        if (stopped) return;
+        setWsActive(false);
+        // Reconnect on abnormal close — code 1000 means the survey finished normally.
+        if (evt.code !== 1000) {
+          reconnectTimerRef.current = setTimeout(connect, 2000);
+        }
+      };
+
+      ws.onerror = () => {
+        if (!stopped) setWsActive(false);
+      };
+    }
+
+    connect();
 
     return () => {
-      ws.close();
+      stopped = true;
+      if (reconnectTimerRef.current) clearTimeout(reconnectTimerRef.current);
+      wsRef.current?.close();
       if (currentObjectUrlRef.current) {
         URL.revokeObjectURL(currentObjectUrlRef.current);
         currentObjectUrlRef.current = null;
@@ -249,14 +273,14 @@ function AnalysisStep({
           <StatusBadge status={statusLabel} />
         </div>
 
-        {/* Live detection stream — shows each annotated frame as the AI processes it */}
-        {!isCompleted && (wsActive || liveFrameSrc) ? (
+        {/* Live detection stream — always visible during processing so user sees progress immediately */}
+        {!isCompleted ? (
           <div className="overflow-hidden rounded-[26px] border-2 border-orange-400 shadow-lg">
             <div className="flex items-center gap-3 bg-orange-500 px-5 py-3">
               <Radio className="h-5 w-5 animate-pulse text-white" />
               <p className="font-bold text-white">Live AI Detection — bounding boxes drawn per frame</p>
               <span className="ml-auto rounded-full bg-white/20 px-3 py-1 text-xs font-bold text-white tracking-widest">
-                {wsActive ? "SCANNING" : "DONE"}
+                {wsActive ? "SCANNING" : liveFrameCount > 0 ? "CONNECTING" : "WAITING"}
               </span>
               {liveFrameCount > 0 && (
                 <span className="rounded-full bg-black/30 px-3 py-1 text-xs font-mono text-white">
@@ -271,9 +295,16 @@ function AnalysisStep({
                 className="h-[480px] w-full bg-black object-contain"
               />
             ) : (
-              <div className="flex h-[480px] items-center justify-center bg-slate-950">
+              <div className="flex h-[480px] flex-col items-center justify-center gap-3 bg-slate-950">
                 <LoaderCircle className="h-8 w-8 animate-spin text-orange-400" />
-                <span className="ml-3 text-sm text-slate-400">Waiting for first frame…</span>
+                <p className="text-sm font-semibold text-slate-300">
+                  {status?.analysis_stage === "extracting_frames"
+                    ? "Extracting road frames from video…"
+                    : "Waiting for first detection frame…"}
+                </p>
+                <p className="text-xs text-slate-500">
+                  Frame {status?.processed_frames ?? 0} / {status?.total_frames ?? "?"}
+                </p>
               </div>
             )}
           </div>
@@ -566,8 +597,8 @@ export function SurveyWorkspacePage() {
   const [plannedRoute, setPlannedRoute] = useState<RoutePlanResponse | null>(null);
   const [videoFile, setVideoFile] = useState<File | null>(null);
   const [gpsFile, setGpsFile] = useState<File | null>(null);
-  const deferredStartQuery = useDeferredValue(startQuery);
-  const deferredEndQuery = useDeferredValue(endQuery);
+  const deferredStartQuery = useDebounce(startQuery, 400);
+  const deferredEndQuery = useDebounce(endQuery, 400);
   const surveyId = survey?.id ?? routeSurveyId ?? null;
 
   const surveyQuery = useQuery({

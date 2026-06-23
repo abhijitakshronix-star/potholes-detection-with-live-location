@@ -1,6 +1,10 @@
+import logging
 import re
+import types
 from collections.abc import Mapping
 from pathlib import Path
+
+logger = logging.getLogger(__name__)
 
 
 def canonicalize_label(value: str) -> str:
@@ -32,6 +36,56 @@ def clip_bbox(bbox: list[float], frame_width: int, frame_height: int) -> list[fl
     return clipped
 
 
+def _patch_aattn_compat(nn_model: object) -> int:
+    """Patch AAttn modules from ultralytics 8.3.63 checkpoints to run under 8.4.75.
+
+    8.3.63 had separate qk (channels: all_head_dim*2) and v (channels: all_head_dim) Conv layers.
+    8.4.75 merged them into a single qkv Conv and updated the forward to call self.qkv().
+    We replace forward on any module that still carries the old qk/v layout.
+    """
+    import torch
+
+    def _compat_forward(self, x):  # noqa: ANN001
+        B, _, H, W = x.shape
+        N = H * W
+        # Reconstruct the concatenated qkv tensor from the two old convolutions.
+        qkv = torch.cat([self.qk(x), self.v(x)], dim=1).flatten(2).transpose(1, 2)
+        if self.area > 1:
+            qkv = qkv.reshape(B * self.area, N // self.area, self.all_head_dim * 3)
+            B, N, _ = qkv.shape
+        q, k, v = (
+            qkv.view(B, N, self.num_heads, self.head_dim * 3)
+            .permute(0, 2, 3, 1)
+            .split([self.head_dim, self.head_dim, self.head_dim], dim=2)
+        )
+        attn = (q.transpose(-2, -1) @ k) * (self.head_dim**-0.5)
+        attn = attn.softmax(dim=-1)
+        x = v @ attn.transpose(-2, -1)
+        x = x.permute(0, 3, 1, 2)
+        v = v.permute(0, 3, 1, 2)
+        if self.area > 1:
+            x = x.reshape(B // self.area, N * self.area, self.all_head_dim)
+            v = v.reshape(B // self.area, N * self.area, self.all_head_dim)
+            B, N, _ = x.shape
+        x = x.reshape(B, H, W, self.all_head_dim).permute(0, 3, 1, 2).contiguous()
+        v = v.reshape(B, H, W, self.all_head_dim).permute(0, 3, 1, 2).contiguous()
+        x = x + self.pe(v)
+        return self.proj(x)
+
+    patched = 0
+    for module in nn_model.modules():
+        if hasattr(module, "qk") and hasattr(module, "v") and not hasattr(module, "qkv"):
+            module.forward = types.MethodType(_compat_forward, module)
+            patched += 1
+
+    if patched:
+        logger.info(
+            "AAttn compat-patch: rewired %d module(s) (checkpoint from ultralytics 8.3.63).",
+            patched,
+        )
+    return patched
+
+
 class YOLODetector:
     def __init__(
         self,
@@ -48,6 +102,7 @@ class YOLODetector:
         from ultralytics import YOLO
 
         self.model = YOLO(str(model_path))
+        _patch_aattn_compat(self.model.model)
         self.supported_classes = {canonicalize_label(item) for item in supported_classes}
         self.class_aliases = {
             canonicalize_label(key): canonicalize_label(value)
