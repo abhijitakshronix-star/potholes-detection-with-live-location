@@ -1,0 +1,280 @@
+- generic [ref=e4]:
+  - complementary [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - generic [ref=e12]:
+        - paragraph [ref=e13]: RoadWatch AI
+        - paragraph [ref=e14]: Road survey operations
+    - navigation [ref=e15]:
+      - link "Survey Tasks" [ref=e16] [cursor=pointer]:
+        - /url: /
+        - img [ref=e17]
+        - text: Survey Tasks
+      - link "Reports" [ref=e20] [cursor=pointer]:
+        - /url: /reports
+        - img [ref=e21]
+        - text: Reports
+      - link "System Setup" [ref=e24] [cursor=pointer]:
+        - /url: /system
+        - img [ref=e25]
+        - text: System Setup
+    - generic [ref=e29]:
+      - img [ref=e30]
+      - generic [ref=e33]:
+        - paragraph [ref=e34]: Hardware bridge
+        - paragraph [ref=e35]: Simulation mode active
+    - generic [ref=e36]:
+      - img [ref=e37]
+      - generic [ref=e40]:
+        - paragraph [ref=e41]: Government POC
+        - paragraph [ref=e42]: Engineer verification required
+  - generic [ref=e43]:
+    - banner [ref=e44]:
+      - generic [ref=e45]:
+        - generic [ref=e47]:
+          - paragraph [ref=e48]: Municipal engineering
+          - paragraph [ref=e49]: Road Survey Console
+        - link "New Survey" [ref=e50] [cursor=pointer]:
+          - /url: /surveys/new
+          - img [ref=e51]
+          - text: New Survey
+    - main [ref=e52]:
+      - generic [ref=e53]:
+        - generic [ref=e55]:
+          - heading "Map View" [level=1] [ref=e56]
+          - paragraph [ref=e57]: Filter, inspect, and dispatch defects directly from the geospatial operations workspace.
+        - generic [ref=e61]:
+          - complementary [ref=e62]:
+            - generic [ref=e63]:
+              - img [ref=e64]
+              - heading "Filters" [level=2] [ref=e66]
+            - generic [ref=e67]:
+              - generic [ref=e68]:
+                - img [ref=e69]
+                - paragraph [ref=e73]: Directions
+              - generic [ref=e74]:
+                - generic [ref=e76]:
+                  - generic [ref=e77]: Start
+                  - generic [ref=e78]:
+                    - img [ref=e79]
+                    - textbox "Start" [ref=e82]:
+                      - /placeholder: Search start
+                - generic [ref=e84]:
+                  - generic [ref=e85]: Destination
+                  - generic [ref=e86]:
+                    - img [ref=e87]
+                    - textbox "Destination" [ref=e90]:
+                      - /placeholder: Search destination
+                - generic [ref=e91]:
+                  - button "Calculate directions" [disabled] [ref=e92]:
+                    - img [ref=e93]
+                  - button "Swap directions" [disabled] [ref=e95]:
+                    - img [ref=e96]
+                  - button "Clear directions" [ref=e99] [cursor=pointer]:
+                    - img [ref=e100]
+            - generic [ref=e103]:
+              - generic [ref=e104]:
+                - generic [ref=e105]: Survey
+                - combobox "Survey" [ref=e106]:
+                  - option "Ward 12 Road Condition Survey"
+                  - option "Downloaded Road Video Demo" [selected]
+                  - option "Downloaded Road Video Demo"
+                  - option "Downloaded Road Video Demo"
+                  - option "Downloaded Road Video Demo"
+                  - option "QA Real Use Case Retest 2026-06-20"
+                  - option "QA Real Use Case 2026-06-20"
+                  - option "QA Real Use Case Upload"
+                  - option "Riverside Connector Inspection"
+                  - option "Pune Central Ward Sweep"
+              - generic [ref=e107]:
+                - generic [ref=e108]: Defect type
+                - combobox "Defect type" [ref=e109]:
+                  - option "All defect types" [selected]
+                  - option "Pothole"
+                  - option "Transverse Crack"
+                  - option "Alligator Crack"
+                  - option "Faded Marking"
+                  - option "Damaged Manhole"
+                  - option "Failed Patch"
+              - generic [ref=e110]:
+                - generic [ref=e111]: Severity
+                - generic [ref=e112]:
+                  - generic [ref=e113]:
+                    - checkbox "high" [checked] [ref=e114]
+                    - generic [ref=e116]: high
+                  - generic [ref=e117]:
+                    - checkbox "medium" [checked] [ref=e118]
+                    - generic [ref=e120]: medium
+                  - generic [ref=e121]:
+                    - checkbox "low" [checked] [ref=e122]
+                    - generic [ref=e124]: low
+              - generic [ref=e125]:
+                - generic [ref=e126]: Status
+                - combobox "Status" [ref=e127]:
+                  - option "All statuses" [selected]
+                  - option "New"
+                  - option "Verified"
+                  - option "Assigned"
+                  - option "In Progress"
+                  - option "Repaired"
+                  - option "Closed"
+              - generic [ref=e128]:
+                - generic [ref=e129]: Ward
+                - combobox "Ward" [ref=e130]:
+                  - option "All wards" [selected]
+              - button "Clear Filters" [ref=e131] [cursor=pointer]
+          - generic [ref=e132]:
+            - generic [ref=e136]:
+              - generic:
+                - generic:
+                  - img
+                - generic:
+                  - button [ref=e138] [cursor=pointer]
+                  - button [ref=e140] [cursor=pointer]
+                  - button [ref=e142] [cursor=pointer]
+                  - button [ref=e144] [cursor=pointer]
+                  - button [ref=e146] [cursor=pointer]
+                  - button [ref=e148] [cursor=pointer]
+                  - button [ref=e150] [cursor=pointer]
+                  - button [ref=e152] [cursor=pointer]
+                  - button [ref=e154] [cursor=pointer]
+                  - button [ref=e156] [cursor=pointer]
+                  - button [ref=e158] [cursor=pointer]
+                  - button [ref=e160] [cursor=pointer]
+                  - button [ref=e162] [cursor=pointer]
+              - generic [ref=e164]:
+                - button "Zoom in" [ref=e165] [cursor=pointer]: +
+                - button "Zoom out" [ref=e166] [cursor=pointer]: −
+            - generic [ref=e167]:
+              - generic [ref=e168]:
+                - generic [ref=e169]:
+                  - paragraph [ref=e170]: Detected Along Route
+                  - heading "Showing 13 defects" [level=2] [ref=e171]
+                - paragraph [ref=e172]: Sorted by captured time
+              - generic [ref=e173]:
+                - button "pothole Pothole Jun 21, 2026, 3:00 PM medium" [ref=e174] [cursor=pointer]:
+                  - img "pothole" [ref=e175]
+                  - generic [ref=e176]:
+                    - paragraph [ref=e177]: Pothole
+                    - paragraph [ref=e178]: Jun 21, 2026, 3:00 PM
+                  - generic [ref=e180]: medium
+                - button "transverse_crack Transverse Crack Jun 21, 2026, 3:00 PM low" [ref=e182] [cursor=pointer]:
+                  - img "transverse_crack" [ref=e183]
+                  - generic [ref=e184]:
+                    - paragraph [ref=e185]: Transverse Crack
+                    - paragraph [ref=e186]: Jun 21, 2026, 3:00 PM
+                  - generic [ref=e188]: low
+                - button "alligator_crack Alligator Crack Jun 21, 2026, 3:00 PM low" [ref=e190] [cursor=pointer]:
+                  - img "alligator_crack" [ref=e191]
+                  - generic [ref=e192]:
+                    - paragraph [ref=e193]: Alligator Crack
+                    - paragraph [ref=e194]: Jun 21, 2026, 3:00 PM
+                  - generic [ref=e196]: low
+                - button "alligator_crack Alligator Crack Jun 21, 2026, 3:00 PM low" [ref=e198] [cursor=pointer]:
+                  - img "alligator_crack" [ref=e199]
+                  - generic [ref=e200]:
+                    - paragraph [ref=e201]: Alligator Crack
+                    - paragraph [ref=e202]: Jun 21, 2026, 3:00 PM
+                  - generic [ref=e204]: low
+                - button "faded_marking Faded Marking Jun 21, 2026, 3:00 PM low" [ref=e206] [cursor=pointer]:
+                  - img "faded_marking" [ref=e207]
+                  - generic [ref=e208]:
+                    - paragraph [ref=e209]: Faded Marking
+                    - paragraph [ref=e210]: Jun 21, 2026, 3:00 PM
+                  - generic [ref=e212]: low
+                - button "pothole Pothole Jun 21, 2026, 3:00 PM low" [ref=e214] [cursor=pointer]:
+                  - img "pothole" [ref=e215]
+                  - generic [ref=e216]:
+                    - paragraph [ref=e217]: Pothole
+                    - paragraph [ref=e218]: Jun 21, 2026, 3:00 PM
+                  - generic [ref=e220]: low
+                - button "transverse_crack Transverse Crack Jun 21, 2026, 3:00 PM low" [ref=e222] [cursor=pointer]:
+                  - img "transverse_crack" [ref=e223]
+                  - generic [ref=e224]:
+                    - paragraph [ref=e225]: Transverse Crack
+                    - paragraph [ref=e226]: Jun 21, 2026, 3:00 PM
+                  - generic [ref=e228]: low
+                - button "alligator_crack Alligator Crack Jun 21, 2026, 3:00 PM low" [ref=e230] [cursor=pointer]:
+                  - img "alligator_crack" [ref=e231]
+                  - generic [ref=e232]:
+                    - paragraph [ref=e233]: Alligator Crack
+                    - paragraph [ref=e234]: Jun 21, 2026, 3:00 PM
+                  - generic [ref=e236]: low
+                - button "damaged_manhole Damaged Manhole Jun 21, 2026, 3:00 PM low" [ref=e238] [cursor=pointer]:
+                  - img "damaged_manhole" [ref=e239]
+                  - generic [ref=e240]:
+                    - paragraph [ref=e241]: Damaged Manhole
+                    - paragraph [ref=e242]: Jun 21, 2026, 3:00 PM
+                  - generic [ref=e244]: low
+                - button "failed_patch Failed Patch Jun 21, 2026, 3:00 PM low" [ref=e246] [cursor=pointer]:
+                  - img "failed_patch" [ref=e247]
+                  - generic [ref=e248]:
+                    - paragraph [ref=e249]: Failed Patch
+                    - paragraph [ref=e250]: Jun 21, 2026, 3:00 PM
+                  - generic [ref=e252]: low
+          - generic [ref=e255]:
+            - generic [ref=e256]:
+              - generic [ref=e257]:
+                - paragraph [ref=e258]: Defect Details
+                - heading "Pothole" [level=3] [ref=e259]
+              - generic [ref=e261]: RW-5057A0AA
+            - generic [ref=e262]:
+              - img "pothole" [ref=e263]
+              - generic [ref=e264]:
+                - generic [ref=e265]:
+                  - paragraph [ref=e266]: Confidence
+                  - paragraph [ref=e267]: 64%
+                - generic [ref=e268]:
+                  - paragraph [ref=e269]: Severity
+                  - generic [ref=e270]: medium
+                - generic [ref=e272]:
+                  - paragraph [ref=e273]: Status
+                  - generic [ref=e274]: New
+              - generic [ref=e276]:
+                - generic [ref=e277]:
+                  - paragraph [ref=e278]: GPS Coordinates
+                  - paragraph [ref=e279]: 18.523650, 73.856880
+                  - paragraph [ref=e280]: Captured Jun 21, 2026, 3:00 PM
+                - button [ref=e281] [cursor=pointer]:
+                  - img [ref=e282]
+              - generic [ref=e285]:
+                - paragraph [ref=e286]: Repair Workflow
+                - generic [ref=e287]:
+                  - generic [ref=e288]:
+                    - generic [ref=e289]: "1"
+                    - generic [ref=e290]:
+                      - paragraph [ref=e291]: New
+                      - paragraph [ref=e292]: Current state
+                  - generic [ref=e293]:
+                    - generic [ref=e294]: "2"
+                    - generic [ref=e295]:
+                      - paragraph [ref=e296]: Verified
+                      - paragraph [ref=e297]: Pending
+                  - generic [ref=e298]:
+                    - generic [ref=e299]: "3"
+                    - generic [ref=e300]:
+                      - paragraph [ref=e301]: Assigned
+                      - paragraph [ref=e302]: Pending
+                  - generic [ref=e303]:
+                    - generic [ref=e304]: "4"
+                    - generic [ref=e305]:
+                      - paragraph [ref=e306]: In Progress
+                      - paragraph [ref=e307]: Pending
+                  - generic [ref=e308]:
+                    - generic [ref=e309]: "5"
+                    - generic [ref=e310]:
+                      - paragraph [ref=e311]: Repaired
+                      - paragraph [ref=e312]: Pending
+                  - generic [ref=e313]:
+                    - generic [ref=e314]: "6"
+                    - generic [ref=e315]:
+                      - paragraph [ref=e316]: Closed
+                      - paragraph [ref=e317]: Pending
+            - generic [ref=e319]:
+              - link "View Frame" [ref=e320] [cursor=pointer]:
+                - /url: http://localhost:8000/uploads/evidence/7fc0acf8-674b-4d73-a94d-58f29cd72566/defect_00013_00.jpg
+                - img [ref=e321]
+                - text: View Frame
+              - button "Create Task" [ref=e325] [cursor=pointer]:
+                - img [ref=e326]
+                - text: Create Task

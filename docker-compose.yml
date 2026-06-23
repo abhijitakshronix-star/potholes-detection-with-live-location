@@ -1,0 +1,67 @@
+﻿version: "3.9"
+
+services:
+  backend:
+    build:
+      context: ./backend
+    environment:
+      DATABASE_URL: postgresql+psycopg://roadwatch:roadwatch@postgres-postgis:5432/roadwatch_ai
+      POSTGIS_ENABLED: "true"
+      UPLOAD_DIR: /app/uploads
+      REPORT_DIR: /app/generated_reports
+      MODEL_PATH: /app/app/ai/weights/best.pt
+      USE_MOCK_DETECTOR: "false"
+      FRAME_EXTRACTION_INTERVAL_SECONDS: "1"
+      BASE_LATITUDE: "18.5204"
+      BASE_LONGITUDE: "73.8567"
+      ROUTE_SERVICE_URL: https://router.project-osrm.org
+      GEOCODING_SERVICE_URL: https://nominatim.openstreetmap.org
+      AI_REPORT_API_URL: ${AI_REPORT_API_URL:-}
+      AI_REPORT_API_KEY: ${AI_REPORT_API_KEY:-}
+      AI_REPORT_MODEL: ${AI_REPORT_MODEL:-}
+      MAX_DUPLICATE_DISTANCE_METERS: "8"
+      MAX_DUPLICATE_TIME_SECONDS: "10"
+    depends_on:
+      postgres-postgis:
+        condition: service_healthy
+    ports:
+      - "8000:8000"
+    volumes:
+      - backend_uploads:/app/uploads
+      - backend_reports:/app/generated_reports
+
+  frontend:
+    build:
+      context: ./frontend
+    environment:
+      VITE_API_BASE_URL: http://localhost:8000/api
+    depends_on:
+      - backend
+    ports:
+      - "3000:3000"
+
+  postgres-postgis:
+    image: postgis/postgis:16-3.4
+    environment:
+      POSTGRES_DB: roadwatch_ai
+      POSTGRES_USER: roadwatch
+      POSTGRES_PASSWORD: roadwatch
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U roadwatch -d roadwatch_ai"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+volumes:
+  backend_uploads:
+  backend_reports:
+  postgres_data:

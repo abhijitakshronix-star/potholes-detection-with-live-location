@@ -1,0 +1,22 @@
+[     200ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:21608
+[   23687ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:21608
+[ 1110280ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:3000/@vite/client:963
+[ 1110288ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_NETWORK_IO_SUSPENDED @ http://127.0.0.1:3000/@vite/client:1034
+[ 1384206ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:21608
+[ 1388521ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:3000/@vite/client:963
+[ 1388525ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_NETWORK_IO_SUSPENDED @ http://127.0.0.1:3000/@vite/client:1034
+[ 2593103ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:21608
+[ 2605243ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:3000/@vite/client:963
+[ 2605244ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_NETWORK_IO_SUSPENDED @ http://127.0.0.1:3000/@vite/client:1034
+[ 2678293ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:21608
+[ 2755311ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://b.basemaps.cartocdn.com/light_all/17/92425/58671@2x.png:0
+[ 2755311ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://b.basemaps.cartocdn.com/light_all/17/92426/58670@2x.png:0
+[ 2755311ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://c.basemaps.cartocdn.com/light_all/17/92425/58672@2x.png:0
+[ 2755313ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://b.basemaps.cartocdn.com/light_all/17/92426/58673@2x.png:0
+[ 2755313ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://a.basemaps.cartocdn.com/light_all/17/92425/58670@2x.png:0
+[ 2755313ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://c.basemaps.cartocdn.com/light_all/17/92427/58670@2x.png:0
+[ 2755313ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://a.basemaps.cartocdn.com/light_all/17/92425/58673@2x.png:0
+[ 2755313ms] [ERROR] Failed to load resource: net::ERR_INTERNET_DISCONNECTED @ https://c.basemaps.cartocdn.com/light_all/17/92427/58673@2x.png:0
+[ 3524239ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:21608
+[ 3983983ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:21608
+[ 4054720ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:21608

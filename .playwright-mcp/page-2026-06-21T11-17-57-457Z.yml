@@ -1,0 +1,353 @@
+- generic [ref=e4]:
+  - complementary [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - generic [ref=e12]:
+        - paragraph [ref=e13]: RoadWatch AI
+        - paragraph [ref=e14]: Municipal road intelligence
+    - navigation [ref=e15]:
+      - link "Dashboard" [ref=e16] [cursor=pointer]:
+        - /url: /
+        - img [ref=e17]
+        - text: Dashboard
+      - link "Upload Survey" [ref=e19] [cursor=pointer]:
+        - /url: /upload
+        - img [ref=e20]
+        - text: Upload Survey
+      - link "Live Inspection" [ref=e23] [cursor=pointer]:
+        - /url: /live-inspection
+        - img [ref=e24]
+        - text: Live Inspection
+      - link "Pilot Program" [ref=e30] [cursor=pointer]:
+        - /url: /pilot-program
+        - img [ref=e31]
+        - text: Pilot Program
+      - link "Map View" [ref=e34] [cursor=pointer]:
+        - /url: /map
+        - img [ref=e35]
+        - text: Map View
+      - link "Defects" [ref=e37] [cursor=pointer]:
+        - /url: /defects
+        - img [ref=e38]
+        - text: Defects
+      - link "Reports" [ref=e40] [cursor=pointer]:
+        - /url: /reports
+        - img [ref=e41]
+        - text: Reports
+      - link "Repair Tasks" [ref=e44] [cursor=pointer]:
+        - /url: /repair-tasks
+        - img [ref=e45]
+        - text: Repair Tasks
+    - generic [ref=e47]:
+      - paragraph [ref=e48]: Deployment
+      - paragraph [ref=e49]: City of Riverton
+      - paragraph [ref=e50]: Public Works Admin
+    - generic [ref=e51]:
+      - generic [ref=e52]: AK
+      - generic [ref=e53]:
+        - paragraph [ref=e54]: Aarav Nair
+        - paragraph [ref=e55]: Road Inspector Lead
+      - img [ref=e56]
+  - generic [ref=e58]:
+    - banner [ref=e59]:
+      - generic [ref=e61]:
+        - generic [ref=e62]:
+          - img [ref=e63]
+          - generic [ref=e65]: May 12 - May 18, 2025
+        - button "3" [ref=e66] [cursor=pointer]:
+          - img [ref=e67]
+          - generic [ref=e70]: "3"
+        - button [ref=e71] [cursor=pointer]:
+          - img [ref=e72]
+    - main [ref=e75]:
+      - generic [ref=e76]:
+        - generic [ref=e77]:
+          - generic [ref=e78]:
+            - heading "Downloaded Road Video Demo" [level=1] [ref=e89]
+            - paragraph [ref=e80]: Review uploaded road footage with synced detections, jump to defect timestamps, and validate the route against the live map.
+          - generic [ref=e81]:
+            - link "Open Map View" [ref=e82] [cursor=pointer]:
+              - /url: /map?survey=635bdbc8-cbaf-48c8-8819-fc230b067e6a
+              - text: Open Map View
+              - img [ref=e83]
+            - link "Back To Upload" [ref=e85] [cursor=pointer]:
+              - /url: /upload
+        - generic [ref=e90]:
+          - generic [ref=e92]:
+            - img [ref=e93]
+            - generic [ref=e96]:
+              - paragraph [ref=e97]: Survey Status
+              - generic [ref=e99]: completed
+          - generic [ref=e101]:
+            - img [ref=e102]
+            - generic [ref=e109]:
+              - paragraph [ref=e110]: Detections
+              - paragraph [ref=e111]: "18"
+          - generic [ref=e113]:
+            - img [ref=e114]
+            - generic [ref=e117]:
+              - paragraph [ref=e118]: Frames Processed
+              - paragraph [ref=e119]: 18/18
+          - generic [ref=e121]:
+            - img [ref=e122]
+            - generic [ref=e125]:
+              - paragraph [ref=e126]: Playback Clock
+              - paragraph [ref=e127]: 0:14
+        - generic [ref=e128]:
+          - generic [ref=e129]:
+            - generic [ref=e130]:
+              - paragraph [ref=e131]: Road Video Review
+              - heading "Moving footage with detection overlays" [level=2] [ref=e132]
+            - generic [ref=e133]:
+              - generic [ref=e136]:
+                - generic [ref=e137]:
+                  - paragraph [ref=e138]: Pothole
+                  - paragraph [ref=e139]: Frame 336 at 0:14
+                - generic [ref=e140]: medium
+              - paragraph [ref=e142]: Bounding boxes are drawn from backend detections nearest to the current playback timestamp, so operators can verify what the model flagged before dispatching repairs.
+          - complementary [ref=e143]:
+            - generic [ref=e144]:
+              - generic [ref=e145]:
+                - img [ref=e146]
+                - generic [ref=e148]:
+                  - paragraph [ref=e149]: Current Finding
+                  - heading "Operator summary" [level=2] [ref=e150]
+              - generic [ref=e151]:
+                - generic [ref=e152]:
+                  - generic [ref=e153]:
+                    - generic [ref=e154]:
+                      - paragraph [ref=e155]: Pothole
+                      - paragraph [ref=e156]: "Defect #2335A952"
+                    - generic [ref=e157]: medium
+                  - generic [ref=e159]:
+                    - generic [ref=e160]:
+                      - paragraph [ref=e161]: Confidence
+                      - paragraph [ref=e162]: 52%
+                    - generic [ref=e163]:
+                      - paragraph [ref=e164]: Priority
+                      - paragraph [ref=e165]: Medium
+                    - generic [ref=e166]:
+                      - paragraph [ref=e167]: Status
+                      - paragraph [ref=e168]: New
+                    - generic [ref=e169]:
+                      - paragraph [ref=e170]: Captured
+                      - paragraph [ref=e171]: 0:14
+                - generic [ref=e172]:
+                  - paragraph [ref=e173]: Location
+                  - paragraph [ref=e174]: 18.52390, 73.85706
+                  - paragraph [ref=e175]: Pothole is the current focus item at 0:14. Severity is medium and the repair priority is medium, so this evidence can now be verified on the map and forwarded to the field repair queue.
+            - generic [ref=e176]:
+              - generic [ref=e177]:
+                - img [ref=e178]
+                - generic [ref=e182]:
+                  - paragraph [ref=e183]: Survey Metadata
+                  - heading "Processing context" [level=2] [ref=e184]
+              - generic [ref=e185]:
+                - generic [ref=e186]:
+                  - paragraph [ref=e187]: Created
+                  - paragraph [ref=e188]: Jun 21, 2026, 11:16 AM
+                - generic [ref=e189]:
+                  - paragraph [ref=e190]: Description
+                  - paragraph [ref=e191]: Sample road-driving clip queued for survey playback, detection review, and map validation.
+        - generic [ref=e192]:
+          - generic [ref=e193]:
+            - generic [ref=e194]:
+              - generic [ref=e195]:
+                - paragraph [ref=e196]: Map Validation
+                - heading "Route and defect positions" [level=2] [ref=e197]
+              - paragraph [ref=e198]: Survey route loaded
+            - generic [ref=e201]:
+              - generic:
+                - generic:
+                  - img
+                - generic:
+                  - button [ref=e203] [cursor=pointer]
+                  - button [ref=e205] [cursor=pointer]
+                  - button [ref=e207] [cursor=pointer]
+                  - button [ref=e209] [cursor=pointer]
+                  - button [ref=e211] [cursor=pointer]
+                  - button [ref=e213] [cursor=pointer]
+                  - button [ref=e215] [cursor=pointer]
+                  - button [ref=e217] [cursor=pointer]
+                  - button [ref=e219] [cursor=pointer]
+                  - button [ref=e221] [cursor=pointer]
+                  - button [ref=e223] [cursor=pointer]
+                  - button [ref=e225] [cursor=pointer]
+                  - button [ref=e227] [cursor=pointer]
+                  - button [ref=e229] [cursor=pointer]
+                  - button [ref=e231] [cursor=pointer]
+                  - button [ref=e233] [cursor=pointer]
+                  - button [ref=e235] [cursor=pointer]
+                  - button [ref=e237] [cursor=pointer]
+              - generic [ref=e239]:
+                - button "Zoom in" [ref=e240] [cursor=pointer]: +
+                - button "Zoom out" [ref=e241] [cursor=pointer]: −
+          - complementary [ref=e242]:
+            - generic [ref=e243]:
+              - generic [ref=e244]:
+                - paragraph [ref=e245]: Defect Timeline
+                - heading "Jump to detections" [level=2] [ref=e246]
+              - paragraph [ref=e247]: 18 items
+            - generic [ref=e248]:
+              - button "Waterlogging 0:01 - frame 24 low 77% confidence Priority Low" [ref=e249] [cursor=pointer]:
+                - generic [ref=e250]:
+                  - generic [ref=e251]:
+                    - paragraph [ref=e252]: Waterlogging
+                    - paragraph [ref=e253]: 0:01 - frame 24
+                  - generic [ref=e254]: low
+                - generic [ref=e256]:
+                  - generic [ref=e257]: 77% confidence
+                  - generic [ref=e258]: Priority Low
+              - button "Transverse Crack 0:02 - frame 48 low 56% confidence Priority Low" [ref=e259] [cursor=pointer]:
+                - generic [ref=e260]:
+                  - generic [ref=e261]:
+                    - paragraph [ref=e262]: Transverse Crack
+                    - paragraph [ref=e263]: 0:02 - frame 48
+                  - generic [ref=e264]: low
+                - generic [ref=e266]:
+                  - generic [ref=e267]: 56% confidence
+                  - generic [ref=e268]: Priority Low
+              - button "Failed Patch 0:03 - frame 72 medium 91% confidence Priority Medium" [ref=e269] [cursor=pointer]:
+                - generic [ref=e270]:
+                  - generic [ref=e271]:
+                    - paragraph [ref=e272]: Failed Patch
+                    - paragraph [ref=e273]: 0:03 - frame 72
+                  - generic [ref=e274]: medium
+                - generic [ref=e276]:
+                  - generic [ref=e277]: 91% confidence
+                  - generic [ref=e278]: Priority Medium
+              - button "Failed Patch 0:04 - frame 96 low 52% confidence Priority Low" [ref=e279] [cursor=pointer]:
+                - generic [ref=e280]:
+                  - generic [ref=e281]:
+                    - paragraph [ref=e282]: Failed Patch
+                    - paragraph [ref=e283]: 0:04 - frame 96
+                  - generic [ref=e284]: low
+                - generic [ref=e286]:
+                  - generic [ref=e287]: 52% confidence
+                  - generic [ref=e288]: Priority Low
+              - button "Longitudinal Crack 0:05 - frame 120 medium 61% confidence Priority Medium" [ref=e289] [cursor=pointer]:
+                - generic [ref=e290]:
+                  - generic [ref=e291]:
+                    - paragraph [ref=e292]: Longitudinal Crack
+                    - paragraph [ref=e293]: 0:05 - frame 120
+                  - generic [ref=e294]: medium
+                - generic [ref=e296]:
+                  - generic [ref=e297]: 61% confidence
+                  - generic [ref=e298]: Priority Medium
+              - button "Longitudinal Crack 0:07 - frame 168 low 63% confidence Priority Low" [ref=e299] [cursor=pointer]:
+                - generic [ref=e300]:
+                  - generic [ref=e301]:
+                    - paragraph [ref=e302]: Longitudinal Crack
+                    - paragraph [ref=e303]: 0:07 - frame 168
+                  - generic [ref=e304]: low
+                - generic [ref=e306]:
+                  - generic [ref=e307]: 63% confidence
+                  - generic [ref=e308]: Priority Low
+              - button "Failed Patch 0:08 - frame 192 medium 82% confidence Priority Medium" [ref=e309] [cursor=pointer]:
+                - generic [ref=e310]:
+                  - generic [ref=e311]:
+                    - paragraph [ref=e312]: Failed Patch
+                    - paragraph [ref=e313]: 0:08 - frame 192
+                  - generic [ref=e314]: medium
+                - generic [ref=e316]:
+                  - generic [ref=e317]: 82% confidence
+                  - generic [ref=e318]: Priority Medium
+              - button "Pothole 0:09 - frame 216 medium 64% confidence Priority Medium" [ref=e319] [cursor=pointer]:
+                - generic [ref=e320]:
+                  - generic [ref=e321]:
+                    - paragraph [ref=e322]: Pothole
+                    - paragraph [ref=e323]: 0:09 - frame 216
+                  - generic [ref=e324]: medium
+                - generic [ref=e326]:
+                  - generic [ref=e327]: 64% confidence
+                  - generic [ref=e328]: Priority Medium
+              - button "Transverse Crack 0:10 - frame 240 low 81% confidence Priority Low" [ref=e329] [cursor=pointer]:
+                - generic [ref=e330]:
+                  - generic [ref=e331]:
+                    - paragraph [ref=e332]: Transverse Crack
+                    - paragraph [ref=e333]: 0:10 - frame 240
+                  - generic [ref=e334]: low
+                - generic [ref=e336]:
+                  - generic [ref=e337]: 81% confidence
+                  - generic [ref=e338]: Priority Low
+              - button "Faded Marking 0:10 - frame 240 low 77% confidence Priority Low" [ref=e339] [cursor=pointer]:
+                - generic [ref=e340]:
+                  - generic [ref=e341]:
+                    - paragraph [ref=e342]: Faded Marking
+                    - paragraph [ref=e343]: 0:10 - frame 240
+                  - generic [ref=e344]: low
+                - generic [ref=e346]:
+                  - generic [ref=e347]: 77% confidence
+                  - generic [ref=e348]: Priority Low
+              - button "Transverse Crack 0:11 - frame 264 low 91% confidence Priority Low" [ref=e349] [cursor=pointer]:
+                - generic [ref=e350]:
+                  - generic [ref=e351]:
+                    - paragraph [ref=e352]: Transverse Crack
+                    - paragraph [ref=e353]: 0:11 - frame 264
+                  - generic [ref=e354]: low
+                - generic [ref=e356]:
+                  - generic [ref=e357]: 91% confidence
+                  - generic [ref=e358]: Priority Low
+              - button "Waterlogging 0:12 - frame 288 low 66% confidence Priority Low" [ref=e359] [cursor=pointer]:
+                - generic [ref=e360]:
+                  - generic [ref=e361]:
+                    - paragraph [ref=e362]: Waterlogging
+                    - paragraph [ref=e363]: 0:12 - frame 288
+                  - generic [ref=e364]: low
+                - generic [ref=e366]:
+                  - generic [ref=e367]: 66% confidence
+                  - generic [ref=e368]: Priority Low
+              - button "Longitudinal Crack 0:13 - frame 312 low 90% confidence Priority Low" [ref=e369] [cursor=pointer]:
+                - generic [ref=e370]:
+                  - generic [ref=e371]:
+                    - paragraph [ref=e372]: Longitudinal Crack
+                    - paragraph [ref=e373]: 0:13 - frame 312
+                  - generic [ref=e374]: low
+                - generic [ref=e376]:
+                  - generic [ref=e377]: 90% confidence
+                  - generic [ref=e378]: Priority Low
+              - button "Faded Marking 0:13 - frame 312 low 52% confidence Priority Low" [ref=e379] [cursor=pointer]:
+                - generic [ref=e380]:
+                  - generic [ref=e381]:
+                    - paragraph [ref=e382]: Faded Marking
+                    - paragraph [ref=e383]: 0:13 - frame 312
+                  - generic [ref=e384]: low
+                - generic [ref=e386]:
+                  - generic [ref=e387]: 52% confidence
+                  - generic [ref=e388]: Priority Low
+              - button "Pothole 0:14 - frame 336 medium 52% confidence Priority Medium" [active] [ref=e389] [cursor=pointer]:
+                - generic [ref=e390]:
+                  - generic [ref=e391]:
+                    - paragraph [ref=e392]: Pothole
+                    - paragraph [ref=e393]: 0:14 - frame 336
+                  - generic [ref=e394]: medium
+                - generic [ref=e396]:
+                  - generic [ref=e397]: 52% confidence
+                  - generic [ref=e398]: Priority Medium
+              - button "Alligator Crack 0:16 - frame 384 low 96% confidence Priority Low" [ref=e399] [cursor=pointer]:
+                - generic [ref=e400]:
+                  - generic [ref=e401]:
+                    - paragraph [ref=e402]: Alligator Crack
+                    - paragraph [ref=e403]: 0:16 - frame 384
+                  - generic [ref=e404]: low
+                - generic [ref=e406]:
+                  - generic [ref=e407]: 96% confidence
+                  - generic [ref=e408]: Priority Low
+              - button "Longitudinal Crack 0:17 - frame 408 medium 46% confidence Priority Medium" [ref=e409] [cursor=pointer]:
+                - generic [ref=e410]:
+                  - generic [ref=e411]:
+                    - paragraph [ref=e412]: Longitudinal Crack
+                    - paragraph [ref=e413]: 0:17 - frame 408
+                  - generic [ref=e414]: medium
+                - generic [ref=e416]:
+                  - generic [ref=e417]: 46% confidence
+                  - generic [ref=e418]: Priority Medium
+              - button "Failed Patch 0:17 - frame 408 medium 77% confidence Priority Medium" [ref=e419] [cursor=pointer]:
+                - generic [ref=e420]:
+                  - generic [ref=e421]:
+                    - paragraph [ref=e422]: Failed Patch
+                    - paragraph [ref=e423]: 0:17 - frame 408
+                  - generic [ref=e424]: medium
+                - generic [ref=e426]:
+                  - generic [ref=e427]: 77% confidence
+                  - generic [ref=e428]: Priority Medium

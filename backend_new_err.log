@@ -1,0 +1,10 @@
+INFO:     Started server process [26892]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     ('127.0.0.1', 56935) - "WebSocket /api/surveys/9df2a647-4756-491b-bf91-1c99575634f4/live-frames" [accepted]
+INFO:     connection open
+INFO:     connection closed
+INFO:     ('127.0.0.1', 51600) - "WebSocket /api/surveys/9fac9a79-dc80-4f9e-a873-650b6684ab19/live-frames" [accepted]
+INFO:     connection open
+INFO:     connection closed

@@ -1,0 +1,270 @@
+- generic [ref=e4]:
+  - complementary [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - generic [ref=e12]:
+        - paragraph [ref=e13]: RoadWatch AI
+        - paragraph [ref=e14]: Municipal road intelligence
+    - navigation [ref=e15]:
+      - link "Dashboard" [ref=e16] [cursor=pointer]:
+        - /url: /
+        - img [ref=e17]
+        - text: Dashboard
+      - link "Upload Survey" [ref=e19] [cursor=pointer]:
+        - /url: /upload
+        - img [ref=e20]
+        - text: Upload Survey
+      - link "Live Inspection" [ref=e23] [cursor=pointer]:
+        - /url: /live-inspection
+        - img [ref=e24]
+        - text: Live Inspection
+      - link "Pilot Program" [ref=e30] [cursor=pointer]:
+        - /url: /pilot-program
+        - img [ref=e31]
+        - text: Pilot Program
+      - link "Map View" [ref=e34] [cursor=pointer]:
+        - /url: /map
+        - img [ref=e35]
+        - text: Map View
+      - link "Defects" [ref=e37] [cursor=pointer]:
+        - /url: /defects
+        - img [ref=e38]
+        - text: Defects
+      - link "Reports" [ref=e40] [cursor=pointer]:
+        - /url: /reports
+        - img [ref=e41]
+        - text: Reports
+      - link "Repair Tasks" [ref=e44] [cursor=pointer]:
+        - /url: /repair-tasks
+        - img [ref=e45]
+        - text: Repair Tasks
+    - generic [ref=e47]:
+      - paragraph [ref=e48]: Deployment
+      - paragraph [ref=e49]: City of Riverton
+      - paragraph [ref=e50]: Public Works Admin
+    - generic [ref=e51]:
+      - generic [ref=e52]: AK
+      - generic [ref=e53]:
+        - paragraph [ref=e54]: Aarav Nair
+        - paragraph [ref=e55]: Road Inspector Lead
+      - img [ref=e56]
+  - generic [ref=e58]:
+    - banner [ref=e59]:
+      - generic [ref=e61]:
+        - generic [ref=e62]:
+          - img [ref=e63]
+          - generic [ref=e65]: May 12 - May 18, 2025
+        - button "3" [ref=e66] [cursor=pointer]:
+          - img [ref=e67]
+          - generic [ref=e70]: "3"
+        - button [ref=e71] [cursor=pointer]:
+          - img [ref=e72]
+    - main [ref=e75]:
+      - generic [ref=e76]:
+        - generic [ref=e78]:
+          - heading "Live Inspection" [level=1] [ref=e79]
+          - paragraph [ref=e80]: Choose a prepared government corridor or plan a live route on the city map, then replay a road-inspection run with officer-ready findings.
+        - generic [ref=e81]:
+          - generic [ref=e83]:
+            - img [ref=e85]
+            - generic [ref=e89]:
+              - paragraph [ref=e90]: Selected Corridor
+              - paragraph [ref=e91]: Ward 12
+              - paragraph [ref=e92]: Shivajinagar Court - Swargate Depot
+          - generic [ref=e94]:
+            - img [ref=e96]
+            - generic [ref=e99]:
+              - paragraph [ref=e100]: Coverage
+              - paragraph [ref=e101]: 0.0 km
+              - paragraph [ref=e102]: 5.1 km total route
+          - generic [ref=e104]:
+            - img [ref=e106]
+            - generic [ref=e109]:
+              - paragraph [ref=e110]: Detections
+              - paragraph [ref=e111]: "0"
+              - paragraph [ref=e112]: 0 of 168 frames processed
+          - generic [ref=e114]:
+            - img [ref=e116]
+            - generic [ref=e118]:
+              - paragraph [ref=e119]: Urgent Items
+              - paragraph [ref=e120]: "0"
+              - paragraph [ref=e121]: Escalated for rapid maintenance action
+        - generic [ref=e122]:
+          - complementary [ref=e123]:
+            - generic [ref=e124]:
+              - generic [ref=e125]:
+                - img [ref=e126]
+                - generic [ref=e130]:
+                  - paragraph [ref=e131]: Corridor Mode
+                  - heading "Choose how to inspect" [level=2] [ref=e132]
+              - generic [ref=e133]:
+                - button "Demo corridor replay" [ref=e134] [cursor=pointer]:
+                  - img [ref=e135]
+                  - text: Demo corridor replay
+                - button "Live route planner" [ref=e141] [cursor=pointer]:
+                  - img [ref=e142]
+                  - text: Live route planner
+              - generic [ref=e146]:
+                - paragraph [ref=e147]: Live Planner
+                - paragraph [ref=e148]: Start and end points are ready. Compute the live route.
+                - generic [ref=e149]:
+                  - generic [ref=e150]:
+                    - paragraph [ref=e151]: Start point
+                    - paragraph [ref=e152]: 18.52075, 73.85946
+                  - generic [ref=e153]:
+                    - paragraph [ref=e154]: End point
+                    - paragraph [ref=e155]: 18.51831, 73.85967
+                - generic [ref=e156]:
+                  - button "Compute live route" [ref=e157] [cursor=pointer]:
+                    - img [ref=e158]
+                    - text: Compute live route
+                  - button "Clear planner" [ref=e162] [cursor=pointer]:
+                    - img [ref=e163]
+                    - text: Clear planner
+                - paragraph [ref=e337]: Request failed with status code 404
+            - generic [ref=e166]:
+              - generic [ref=e167]:
+                - img [ref=e168]
+                - generic [ref=e172]:
+                  - paragraph [ref=e173]: Corridor Library
+                  - heading "Choose a route" [level=2] [ref=e174]
+              - generic [ref=e175]:
+                - button "Ward 12 Ward 12 Bus Corridor Shivajinagar Court - Swargate Depot Selected Distance 5.1 km Duration 14 min Expected findings 4 defects" [ref=e176] [cursor=pointer]:
+                  - generic [ref=e177]:
+                    - generic [ref=e178]:
+                      - paragraph [ref=e179]: Ward 12
+                      - heading "Ward 12 Bus Corridor" [level=3] [ref=e180]
+                      - paragraph [ref=e181]: Shivajinagar Court - Swargate Depot
+                    - generic [ref=e182]: Selected
+                  - generic [ref=e183]:
+                    - generic [ref=e184]:
+                      - paragraph [ref=e185]: Distance
+                      - paragraph [ref=e186]: 5.1 km
+                    - generic [ref=e187]:
+                      - paragraph [ref=e188]: Duration
+                      - paragraph [ref=e189]: 14 min
+                    - generic [ref=e190]:
+                      - paragraph [ref=e191]: Expected findings
+                      - paragraph [ref=e192]: 4 defects
+                - button "Ward 11 Riverside Connector Westbound Sangam Bridge - Warje Depot West Distance 6.4 km Duration 17 min Expected findings 4 defects" [ref=e193] [cursor=pointer]:
+                  - generic [ref=e194]:
+                    - generic [ref=e195]:
+                      - paragraph [ref=e196]: Ward 11
+                      - heading "Riverside Connector Westbound" [level=3] [ref=e197]
+                      - paragraph [ref=e198]: Sangam Bridge - Warje Depot
+                    - generic [ref=e199]: West
+                  - generic [ref=e200]:
+                    - generic [ref=e201]:
+                      - paragraph [ref=e202]: Distance
+                      - paragraph [ref=e203]: 6.4 km
+                    - generic [ref=e204]:
+                      - paragraph [ref=e205]: Duration
+                      - paragraph [ref=e206]: 17 min
+                    - generic [ref=e207]:
+                      - paragraph [ref=e208]: Expected findings
+                      - paragraph [ref=e209]: 4 defects
+                - button "Ward 13 Airport Link East Zone Yerawada Post - Airport Cargo Gate East Distance 4.6 km Duration 13 min Expected findings 4 defects" [ref=e210] [cursor=pointer]:
+                  - generic [ref=e211]:
+                    - generic [ref=e212]:
+                      - paragraph [ref=e213]: Ward 13
+                      - heading "Airport Link East Zone" [level=3] [ref=e214]
+                      - paragraph [ref=e215]: Yerawada Post - Airport Cargo Gate
+                    - generic [ref=e216]: East
+                  - generic [ref=e217]:
+                    - generic [ref=e218]:
+                      - paragraph [ref=e219]: Distance
+                      - paragraph [ref=e220]: 4.6 km
+                    - generic [ref=e221]:
+                      - paragraph [ref=e222]: Duration
+                      - paragraph [ref=e223]: 13 min
+                    - generic [ref=e224]:
+                      - paragraph [ref=e225]: Expected findings
+                      - paragraph [ref=e226]: 4 defects
+            - generic [ref=e227]:
+              - paragraph [ref=e228]: Replay Controls
+              - generic [ref=e229]:
+                - generic [ref=e230]: Ready
+                - paragraph [ref=e231]: Prerecorded survey replay using a municipal dashcam run with synchronized GPS breadcrumbs.
+              - generic [ref=e232]:
+                - button "Start Inspection" [ref=e233] [cursor=pointer]:
+                  - img [ref=e234]
+                  - text: Start Inspection
+                - button "Reset" [ref=e237] [cursor=pointer]:
+                  - img [ref=e238]
+                  - text: Reset
+              - generic [ref=e241]:
+                - generic [ref=e242]: Replay speed
+                - combobox "Replay speed" [ref=e243]:
+                  - option "1x speed" [selected]
+                  - option "2x speed"
+                  - option "4x speed"
+              - generic [ref=e244]:
+                - generic [ref=e245]:
+                  - generic [ref=e246]:
+                    - paragraph [ref=e247]: Progress
+                    - paragraph [ref=e248]: 0%
+                  - img [ref=e249]
+                - paragraph [ref=e253]: "Current checkpoint: Shivajinagar Court"
+          - generic [ref=e255]:
+            - generic [ref=e256]:
+              - generic [ref=e257]:
+                - paragraph [ref=e258]: Operational Map
+                - heading "Live route planning and inspection" [level=2] [ref=e329]
+                - paragraph [ref=e260]: Click once for the start point and once for the end point. After the route is computed, the inspection replay uses that real corridor geometry.
+              - generic [ref=e261]:
+                - paragraph [ref=e262]: Next checkpoint
+                - paragraph [ref=e263]: Shivajinagar Court
+                - paragraph [ref=e264]: Jangli Maharaj Road
+            - generic [ref=e266]:
+              - generic:
+                - generic:
+                  - img
+                - button [ref=e270] [cursor=pointer]
+              - generic:
+                - generic [ref=e272]:
+                  - button "Zoom in" [ref=e273] [cursor=pointer]: +
+                  - button "Zoom out" [ref=e274] [cursor=pointer]: −
+                - generic [ref=e275]:
+                  - link "Leaflet" [ref=e276] [cursor=pointer]:
+                    - /url: https://leafletjs.com
+                    - img [ref=e277]
+                    - text: Leaflet
+                  - text: "| © OpenStreetMap contributors © CARTO"
+            - generic [ref=e281]:
+              - generic [ref=e282]:
+                - paragraph [ref=e283]: Route
+                - paragraph [ref=e284]: Bajirao Road
+                - paragraph [ref=e285]: Central zone operations corridor
+              - generic [ref=e286]:
+                - paragraph [ref=e287]: Inspection source
+                - paragraph [ref=e288]: Replay-based live demo
+                - paragraph [ref=e289]: Recorded survey video plus matched GPS checkpoints
+              - generic [ref=e290]:
+                - paragraph [ref=e291]: Next likely finding
+                - paragraph [ref=e292]: Pothole
+                - paragraph [ref=e293]: Jangli Maharaj Road - Left wheel path
+          - complementary [ref=e294]:
+            - generic [ref=e295]:
+              - generic [ref=e296]:
+                - paragraph [ref=e297]: Live Frame
+                - heading "Evidence feed" [level=2] [ref=e298]
+              - generic [ref=e299]:
+                - img "Inspection frame" [ref=e301]
+                - generic [ref=e302]:
+                  - generic [ref=e303]:
+                    - paragraph [ref=e304]: Shivajinagar Court
+                    - paragraph [ref=e305]: Jun 21, 2026, 6:42 AM
+                  - generic [ref=e306]: Monitoring
+                - paragraph [ref=e307]: Replay is monitoring road frames and will post detections here as checkpoints are processed.
+            - generic [ref=e308]:
+              - generic [ref=e309]:
+                - img [ref=e310]
+                - generic [ref=e316]:
+                  - paragraph [ref=e317]: Detection Console
+                  - heading "Live findings" [level=2] [ref=e318]
+              - generic [ref=e320]: No defects posted yet. Start the replay to stream pothole and crack events into the operations console.
+            - generic [ref=e321]:
+              - paragraph [ref=e322]: Officer Briefing
+              - heading "Current answer" [level=2] [ref=e323]
+              - paragraph [ref=e324]: Select the Ward 12 Bus Corridor corridor and start the replay to produce an officer-ready inspection brief for Ward 12.
+              - paragraph [ref=e328]: Prerecorded survey replay using a municipal dashcam run with synchronized GPS breadcrumbs.

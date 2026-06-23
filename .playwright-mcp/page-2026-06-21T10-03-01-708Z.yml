@@ -1,0 +1,243 @@
+- generic [ref=e4]:
+  - complementary [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - generic [ref=e12]:
+        - paragraph [ref=e13]: RoadWatch AI
+        - paragraph [ref=e14]: Municipal road intelligence
+    - navigation [ref=e15]:
+      - link "Dashboard" [ref=e16] [cursor=pointer]:
+        - /url: /
+        - img [ref=e17]
+        - text: Dashboard
+      - link "Upload Survey" [ref=e19] [cursor=pointer]:
+        - /url: /upload
+        - img [ref=e20]
+        - text: Upload Survey
+      - link "Live Inspection" [ref=e23] [cursor=pointer]:
+        - /url: /live-inspection
+        - img [ref=e24]
+        - text: Live Inspection
+      - link "Pilot Program" [ref=e30] [cursor=pointer]:
+        - /url: /pilot-program
+        - img [ref=e31]
+        - text: Pilot Program
+      - link "Map View" [ref=e34] [cursor=pointer]:
+        - /url: /map
+        - img [ref=e35]
+        - text: Map View
+      - link "Defects" [ref=e37] [cursor=pointer]:
+        - /url: /defects
+        - img [ref=e38]
+        - text: Defects
+      - link "Reports" [ref=e40] [cursor=pointer]:
+        - /url: /reports
+        - img [ref=e41]
+        - text: Reports
+      - link "Repair Tasks" [ref=e44] [cursor=pointer]:
+        - /url: /repair-tasks
+        - img [ref=e45]
+        - text: Repair Tasks
+    - generic [ref=e47]:
+      - paragraph [ref=e48]: Deployment
+      - paragraph [ref=e49]: City of Riverton
+      - paragraph [ref=e50]: Public Works Admin
+    - generic [ref=e51]:
+      - generic [ref=e52]: AK
+      - generic [ref=e53]:
+        - paragraph [ref=e54]: Aarav Nair
+        - paragraph [ref=e55]: Road Inspector Lead
+      - img [ref=e56]
+  - generic [ref=e58]:
+    - banner [ref=e59]:
+      - generic [ref=e61]:
+        - generic [ref=e62]:
+          - img [ref=e63]
+          - generic [ref=e65]: May 12 - May 18, 2025
+        - button "3" [ref=e66] [cursor=pointer]:
+          - img [ref=e67]
+          - generic [ref=e70]: "3"
+        - button [ref=e71] [cursor=pointer]:
+          - img [ref=e72]
+    - main [ref=e75]:
+      - generic [ref=e76]:
+        - generic [ref=e77]:
+          - generic [ref=e78]:
+            - heading "Pilot Program" [level=1] [ref=e79]
+            - paragraph [ref=e80]: "Use RoadWatch AI as a controlled government pilot: define ownership, limit the first corridors, and measure whether the platform shortens detection-to-repair response."
+          - generic [ref=e81]:
+            - link "Launch Live Inspection" [ref=e82] [cursor=pointer]:
+              - /url: /live-inspection
+              - img [ref=e83]
+              - text: Launch Live Inspection
+            - link "Upload Field Survey" [ref=e89] [cursor=pointer]:
+              - /url: /upload
+              - img [ref=e90]
+              - text: Upload Field Survey
+        - generic [ref=e93]:
+          - generic [ref=e94]:
+            - paragraph [ref=e95]: Pilot Length
+            - paragraph [ref=e96]: 6 weeks
+            - paragraph [ref=e97]: Enough time to compare repeat corridor runs and contractor action speed.
+          - generic [ref=e98]:
+            - paragraph [ref=e99]: Corridor Count
+            - paragraph [ref=e100]: 3 routes
+            - paragraph [ref=e101]: Start with one bus corridor, one arterial connector, and one logistics corridor.
+          - generic [ref=e102]:
+            - paragraph [ref=e103]: Decision Gate
+            - paragraph [ref=e104]: < 15%
+            - paragraph [ref=e105]: False-positive tolerance before citywide rollout should be approved.
+          - generic [ref=e106]:
+            - paragraph [ref=e107]: Primary Outcome
+            - paragraph [ref=e108]: Faster SLA
+            - paragraph [ref=e109]: The pilot succeeds only if urgent defects reach action faster than the current manual process.
+        - generic [ref=e110]:
+          - generic [ref=e111]:
+            - generic [ref=e112]:
+              - img [ref=e113]
+              - generic [ref=e117]:
+                - paragraph [ref=e118]: Phase 1
+                - heading "Operating model" [level=2] [ref=e119]
+            - generic [ref=e120]:
+              - generic [ref=e121]:
+                - paragraph [ref=e122]: Field Survey Team
+                - paragraph [ref=e123]: Capture corridor runs on scheduled routes, attach vehicle and shift IDs, and escalate blocked roads immediately.
+              - generic [ref=e124]:
+                - paragraph [ref=e125]: Ward Engineer
+                - paragraph [ref=e126]: Verify AI findings, mark urgent hazards, and convert valid detections into repair-ready work packages.
+              - generic [ref=e127]:
+                - paragraph [ref=e128]: Maintenance Control Room
+                - paragraph [ref=e129]: Track corridor health, assign contractors, monitor closure evidence, and brief leadership on SLA exceptions.
+            - generic [ref=e130]:
+              - paragraph [ref=e131]: Priority Use Cases
+              - generic [ref=e132]:
+                - paragraph [ref=e135]: Scheduled bus-route and school-zone inspections
+                - paragraph [ref=e138]: Citizen complaint verification with geo-tagged evidence
+                - paragraph [ref=e141]: Contractor before-and-after closure validation
+          - generic [ref=e142]:
+            - generic [ref=e143]:
+              - img [ref=e144]
+              - generic [ref=e147]:
+                - paragraph [ref=e148]: Pilot KPIs
+                - heading "Success thresholds" [level=2] [ref=e149]
+            - generic [ref=e150]:
+              - generic [ref=e152]:
+                - generic [ref=e153]:
+                  - paragraph [ref=e154]: Km inspected per week
+                  - paragraph [ref=e155]: Proves the team can cover critical wards consistently.
+                - generic [ref=e156]: 35 km+
+              - generic [ref=e158]:
+                - generic [ref=e159]:
+                  - paragraph [ref=e160]: Engineer verification turnaround
+                  - paragraph [ref=e161]: Prevents AI findings from becoming stale.
+                - generic [ref=e162]: < 24 hours
+              - generic [ref=e164]:
+                - generic [ref=e165]:
+                  - paragraph [ref=e166]: Urgent defect response
+                  - paragraph [ref=e167]: Shows the platform improves safety action, not just reporting.
+                - generic [ref=e168]: < 48 hours
+              - generic [ref=e170]:
+                - generic [ref=e171]:
+                  - paragraph [ref=e172]: False positive tolerance
+                  - paragraph [ref=e173]: Keeps inspectors confident in the evidence feed.
+                - generic [ref=e174]: < 15%
+        - generic [ref=e175]:
+          - generic [ref=e176]:
+            - img [ref=e177]
+            - generic [ref=e181]:
+              - paragraph [ref=e182]: Phase 4
+              - heading "Controlled pilot corridors" [level=2] [ref=e183]
+          - generic [ref=e184]:
+            - generic [ref=e185]:
+              - paragraph [ref=e186]: Ward 12
+              - heading "Ward 12 Bus Corridor" [level=3] [ref=e187]
+              - paragraph [ref=e188]: Use this corridor to prove urgent pothole escalation on dense public-transport roads.
+              - generic [ref=e189]:
+                - generic [ref=e190]:
+                  - paragraph [ref=e191]: Distance
+                  - paragraph [ref=e192]: 5.1 km
+                - generic [ref=e193]:
+                  - paragraph [ref=e194]: Expected defects
+                  - paragraph [ref=e195]: "4"
+                - generic [ref=e196]:
+                  - paragraph [ref=e197]: Priority items
+                  - paragraph [ref=e198]: "3"
+              - generic [ref=e199]:
+                - paragraph [ref=e200]: Pilot acceptance
+                - paragraph [ref=e201]: Validate whether Pothole on Bajirao Road can be verified and assigned within the same control-room shift.
+            - generic [ref=e202]:
+              - paragraph [ref=e203]: Ward 11
+              - heading "Riverside Connector Westbound" [level=3] [ref=e204]
+              - paragraph [ref=e205]: Use this corridor to test structural-crack review and arterial-priority maintenance decisions.
+              - generic [ref=e206]:
+                - generic [ref=e207]:
+                  - paragraph [ref=e208]: Distance
+                  - paragraph [ref=e209]: 6.4 km
+                - generic [ref=e210]:
+                  - paragraph [ref=e211]: Expected defects
+                  - paragraph [ref=e212]: "4"
+                - generic [ref=e213]:
+                  - paragraph [ref=e214]: Priority items
+                  - paragraph [ref=e215]: "3"
+              - generic [ref=e216]:
+                - paragraph [ref=e217]: Pilot acceptance
+                - paragraph [ref=e218]: Validate whether Alligator Crack on Karve Road can be verified and assigned within the same control-room shift.
+            - generic [ref=e219]:
+              - paragraph [ref=e220]: Ward 13
+              - heading "Airport Link East Zone" [level=3] [ref=e221]
+              - paragraph [ref=e222]: Use this corridor to validate connector-road safety monitoring for logistics-heavy routes.
+              - generic [ref=e223]:
+                - generic [ref=e224]:
+                  - paragraph [ref=e225]: Distance
+                  - paragraph [ref=e226]: 4.6 km
+                - generic [ref=e227]:
+                  - paragraph [ref=e228]: Expected defects
+                  - paragraph [ref=e229]: "4"
+                - generic [ref=e230]:
+                  - paragraph [ref=e231]: Priority items
+                  - paragraph [ref=e232]: "3"
+              - generic [ref=e233]:
+                - paragraph [ref=e234]: Pilot acceptance
+                - paragraph [ref=e235]: Validate whether Edge Break on Airport Link Road can be verified and assigned within the same control-room shift.
+        - generic [ref=e236]:
+          - generic [ref=e237]:
+            - generic [ref=e238]:
+              - img [ref=e239]
+              - generic [ref=e241]:
+                - paragraph [ref=e242]: Weekly Runbook
+                - heading "How to use the product properly" [level=2] [ref=e243]
+            - generic [ref=e244]:
+              - generic [ref=e245]:
+                - generic [ref=e246]: "1"
+                - paragraph [ref=e247]: Select pilot corridors with high traffic or recurring complaints.
+              - generic [ref=e248]:
+                - generic [ref=e249]: "2"
+                - paragraph [ref=e250]: Capture a corridor run at least twice per week using the same vehicle mount and time window.
+              - generic [ref=e251]:
+                - generic [ref=e252]: "3"
+                - paragraph [ref=e253]: Verify detections in the control room and promote only confirmed hazards into repair tasks.
+              - generic [ref=e254]:
+                - generic [ref=e255]: "4"
+                - paragraph [ref=e256]: Track contractor closure with before-and-after evidence and weekly SLA reporting.
+              - generic [ref=e257]:
+                - generic [ref=e258]: "5"
+                - paragraph [ref=e259]: Review corridor KPIs every Friday and adjust the route list before scaling citywide.
+          - generic [ref=e260]:
+            - generic [ref=e261]:
+              - img [ref=e262]
+              - generic [ref=e264]:
+                - paragraph [ref=e265]: Go / No-Go
+                - heading "Decision checklist before scaling" [level=2] [ref=e266]
+            - generic [ref=e267]:
+              - generic [ref=e268]:
+                - img [ref=e269]
+                - paragraph [ref=e271]: Engineers trust the verification queue enough to approve or reject detections quickly.
+              - generic [ref=e272]:
+                - img [ref=e273]
+                - paragraph [ref=e275]: Urgent hazards move from detection to assigned repair faster than the current manual route.
+              - generic [ref=e276]:
+                - img [ref=e277]
+                - paragraph [ref=e279]: The same corridor can be rescanned without confusing duplicate defects or stale closures.
+              - generic [ref=e280]:
+                - img [ref=e281]
+                - paragraph [ref=e283]: Leadership receives ward-level summaries that connect defects to action, cost, and safety.

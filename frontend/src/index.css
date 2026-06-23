@@ -1,0 +1,117 @@
+@import url("https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-app-bg: #f5f6f4;
+  --color-sidebar: #192a35;
+  --color-panel: #ffffff;
+  --color-border: #e8e3d8;
+  --color-text: #1f2d36;
+  --color-muted: #6f7e86;
+  --color-accent: #f46d30;
+  --color-teal: #20a39e;
+  --color-amber: #f59e0b;
+  --color-red: #ef4444;
+  --color-green: #2f9e61;
+}
+
+@layer base {
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply m-0 bg-civic-bg font-body text-civic-text antialiased;
+  }
+
+  * {
+    @apply border-civic-border;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    @apply font-body;
+  }
+}
+
+@layer components {
+  .surface-card {
+    @apply rounded-panel border border-civic-border bg-civic-panel shadow-panel;
+  }
+
+  .field-label {
+    @apply mb-2 block text-sm font-semibold uppercase tracking-[0.18em] text-civic-muted;
+  }
+
+  .field-input {
+    @apply w-full rounded-2xl border border-civic-border bg-white px-4 py-3 text-base text-civic-text shadow-sm outline-none transition placeholder:text-slate-400 focus:border-orange-300 focus:ring-4 focus:ring-orange-100 file:mr-3 file:rounded-xl file:border-0 file:bg-slate-100 file:px-3 file:py-2 file:text-sm file:font-semibold file:text-civic-text file:cursor-pointer;
+  }
+
+  .primary-button {
+    @apply inline-flex items-center justify-center rounded-xl bg-orange-500 px-5 py-3 text-sm font-bold text-white shadow-lg shadow-orange-600/20 transition hover:bg-orange-600 disabled:cursor-not-allowed disabled:opacity-60;
+  }
+
+  .secondary-button {
+    @apply inline-flex items-center justify-center rounded-xl border border-civic-border bg-white px-5 py-3 text-sm font-bold text-civic-text shadow-sm transition hover:border-orange-300 hover:text-orange-600;
+  }
+
+  .section-kicker {
+    @apply text-xs font-semibold uppercase tracking-[0.18em] text-civic-muted;
+  }
+  .workflow-stat {
+    @apply flex items-center gap-4 rounded-[20px] border border-civic-border bg-white px-5 py-4 shadow-sm;
+  }
+
+  .readiness-row {
+    @apply grid grid-cols-[28px_minmax(0,1fr)_auto] items-center gap-3 rounded-2xl border border-civic-border bg-white p-4 text-sm;
+  }
+
+  .readiness-row svg {
+    @apply h-5 w-5;
+  }
+
+  .readiness-row p:last-child {
+    @apply mt-0.5 text-xs text-civic-muted;
+  }
+
+  .analysis-metric {
+    @apply rounded-2xl border border-civic-border bg-slate-50 p-5;
+  }
+
+  .analysis-metric span {
+    @apply block text-xs font-bold uppercase tracking-[0.14em] text-civic-muted;
+  }
+
+  .analysis-metric strong {
+    @apply mt-2 block text-3xl font-extrabold text-civic-text;
+  }
+
+  .setup-row {
+    @apply flex items-center justify-between gap-4 border-b border-civic-border pb-3 last:border-b-0 last:pb-0;
+  }
+
+  .setup-row dt {
+    @apply text-civic-muted;
+  }
+
+  .setup-row dd {
+    @apply text-right font-bold text-civic-text;
+  }
+}
+
+.leaflet-container {
+  background: #f4efe7;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    scroll-behavior: auto !important;
+    transition-duration: 0ms !important;
+    animation-duration: 0ms !important;
+  }
+}

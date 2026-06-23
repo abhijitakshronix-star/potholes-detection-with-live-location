@@ -1,0 +1,29 @@
+{
+  "trained_at_utc": "2026-06-22T06:04:24.569478+00:00",
+  "source_run": "backend\\training_runs\\rdd2022-india-full-continue-v4",
+  "dataset_yaml": "datasets\\rdd2022\\yolo\\india\\dataset.yaml",
+  "base_weights": "backend\\app\\ai\\weights\\best.pt",
+  "epochs": 2,
+  "imgsz": 512,
+  "batch": 8,
+  "device": "cpu",
+  "integrated_weights": "D:\\antigravity end to end project\\pothole detection\\backend\\app\\ai\\weights\\best.pt",
+  "model_classes": [
+    "longitudinal_crack",
+    "transverse_crack",
+    "alligator_crack",
+    "pothole"
+  ],
+  "final_validation_metrics": {
+    "metrics/precision(B)": 0.39886,
+    "metrics/recall(B)": 0.14222,
+    "metrics/mAP50(B)": 0.09714,
+    "metrics/mAP50-95(B)": 0.03628
+  },
+  "production_runtime": {
+    "detection_threshold": 0.25,
+    "pothole_threshold": 0.25,
+    "model_image_size": 640,
+    "road_region_filter_enabled": true
+  }
+}

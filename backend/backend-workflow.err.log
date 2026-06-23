@@ -1,0 +1,94 @@
+INFO:     Started server process [16928]
+INFO:     Waiting for application startup.
+ERROR:    Traceback (most recent call last):
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 941, in do_execute
+    cursor.execute(statement, parameters)
+sqlite3.OperationalError: disk I/O error
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\starlette\routing.py", line 693, in lifespan
+    async with self.lifespan_context(app) as maybe_state:
+  File "C:\Users\abhay\AppData\Roaming\uv\python\cpython-3.10.18-windows-x86_64-none\lib\contextlib.py", line 199, in __aenter__
+    return await anext(self.gen)
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\abhay\AppData\Roaming\uv\python\cpython-3.10.18-windows-x86_64-none\lib\contextlib.py", line 199, in __aenter__
+    return await anext(self.gen)
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\abhay\AppData\Roaming\uv\python\cpython-3.10.18-windows-x86_64-none\lib\contextlib.py", line 199, in __aenter__
+    return await anext(self.gen)
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\abhay\AppData\Roaming\uv\python\cpython-3.10.18-windows-x86_64-none\lib\contextlib.py", line 199, in __aenter__
+    return await anext(self.gen)
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\abhay\AppData\Roaming\uv\python\cpython-3.10.18-windows-x86_64-none\lib\contextlib.py", line 199, in __aenter__
+    return await anext(self.gen)
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\abhay\AppData\Roaming\uv\python\cpython-3.10.18-windows-x86_64-none\lib\contextlib.py", line 199, in __aenter__
+    return await anext(self.gen)
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\abhay\AppData\Roaming\uv\python\cpython-3.10.18-windows-x86_64-none\lib\contextlib.py", line 199, in __aenter__
+    return await anext(self.gen)
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\abhay\AppData\Roaming\uv\python\cpython-3.10.18-windows-x86_64-none\lib\contextlib.py", line 199, in __aenter__
+    return await anext(self.gen)
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\abhay\AppData\Roaming\uv\python\cpython-3.10.18-windows-x86_64-none\lib\contextlib.py", line 199, in __aenter__
+    return await anext(self.gen)
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\fastapi\routing.py", line 133, in merged_lifespan
+    async with original_context(app) as maybe_original_state:
+  File "C:\Users\abhay\AppData\Roaming\uv\python\cpython-3.10.18-windows-x86_64-none\lib\contextlib.py", line 199, in __aenter__
+    return await anext(self.gen)
+  File "D:\antigravity end to end project\pothole detection\backend\app\main.py", line 29, in lifespan
+    init_db()
+  File "D:\antigravity end to end project\pothole detection\backend\app\database.py", line 49, in init_db
+    Base.metadata.create_all(bind=engine)
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\sqlalchemy\sql\schema.py", line 5868, in create_all
+    bind._run_ddl_visitor(
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 3253, in _run_ddl_visitor
+    conn._run_ddl_visitor(visitorcallable, element, **kwargs)
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2459, in _run_ddl_visitor
+    visitorcallable(self.dialect, self, **kwargs).traverse_single(element)
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\sqlalchemy\sql\visitors.py", line 664, in traverse_single
+    return meth(obj, **kw)
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\sqlalchemy\sql\ddl.py", line 897, in visit_metadata
+    [t for t in tables if self._can_create_table(t)]
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\sqlalchemy\sql\ddl.py", line 897, in <listcomp>
+    [t for t in tables if self._can_create_table(t)]
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\sqlalchemy\sql\ddl.py", line 862, in _can_create_table
+    return not self.checkfirst or not self.dialect.has_table(
+  File "<string>", line 2, in has_table
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\sqlalchemy\engine\reflection.py", line 89, in cache
+    return fn(self, con, *args, **kw)
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\sqlalchemy\dialects\sqlite\base.py", line 2156, in has_table
+    info = self._get_table_pragma(
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\sqlalchemy\dialects\sqlite\base.py", line 2794, in _get_table_pragma
+    cursor = connection.exec_driver_sql(statement)
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1779, in exec_driver_sql
+    ret = self._execute_context(
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1846, in _execute_context
+    return self._exec_single_context(
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1986, in _exec_single_context
+    self._handle_dbapi_exception(
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 2355, in _handle_dbapi_exception
+    raise sqlalchemy_exception.with_traceback(exc_info[2]) from e
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\sqlalchemy\engine\base.py", line 1967, in _exec_single_context
+    self.dialect.do_execute(
+  File "D:\antigravity end to end project\pothole detection\.venv\lib\site-packages\sqlalchemy\engine\default.py", line 941, in do_execute
+    cursor.execute(statement, parameters)
+sqlalchemy.exc.OperationalError: (sqlite3.OperationalError) disk I/O error
+[SQL: PRAGMA main.table_info("audit_logs")]
+(Background on this error at: https://sqlalche.me/e/20/e3q8)
+
+ERROR:    Application startup failed. Exiting.

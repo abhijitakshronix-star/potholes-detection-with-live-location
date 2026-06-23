@@ -1,0 +1,100 @@
+[     216ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:21608
+[ 1119117ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:21608
+[ 2088899ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:21608
+[ 2111471ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:21608
+[ 2483290ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:21608
+[ 2583244ms] ReferenceError: useRef is not defined
+    at SurveyWorkspacePage (http://127.0.0.1:3000/src/pages/SurveyWorkspace.tsx?t=1782152665299:859:25)
+    at renderWithHooks (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:11596:26)
+    at updateFunctionComponent (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:14630:28)
+    at beginWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:15972:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3680:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3705:24)
+    at invokeGuardedCallback (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3739:39)
+    at beginWork$1 (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19818:15)
+    at performUnitOfWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19251:20)
+    at workLoopSync (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19190:13)
+[ 2583245ms] ReferenceError: useRef is not defined
+    at SurveyWorkspacePage (http://127.0.0.1:3000/src/pages/SurveyWorkspace.tsx?t=1782152665299:859:25)
+    at renderWithHooks (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:11596:26)
+    at updateFunctionComponent (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:14630:28)
+    at beginWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:15972:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3680:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3705:24)
+    at invokeGuardedCallback (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3739:39)
+    at beginWork$1 (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19818:15)
+    at performUnitOfWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19251:20)
+    at workLoopSync (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19190:13)
+[ 2583245ms] [ERROR] The above error occurred in the <SurveyWorkspacePage> component:
+
+    at SurveyWorkspacePage (http://127.0.0.1:3000/src/pages/SurveyWorkspace.tsx?t=1782152665299:846:39)
+    at RenderedRoute (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:4122:5)
+    at Outlet (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:4528:26)
+    at main
+    at div
+    at div
+    at div
+    at AppShell (http://127.0.0.1:3000/src/app/AppShell.tsx:25:20)
+    at RenderedRoute (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:4122:5)
+    at Routes (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:4592:5)
+    at App
+    at Router (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:4535:15)
+    at BrowserRouter (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:5273:5)
+    at QueryClientProvider (http://127.0.0.1:3000/node_modules/.vite/deps/@tanstack_react-query.js?v=e310f349:3235:3)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:14079
+[ 2583246ms] ReferenceError: useRef is not defined
+    at SurveyWorkspacePage (http://127.0.0.1:3000/src/pages/SurveyWorkspace.tsx?t=1782152665299:859:25)
+    at renderWithHooks (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:11596:26)
+    at updateFunctionComponent (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:14630:28)
+    at beginWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:15972:22)
+    at beginWork$1 (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19806:22)
+    at performUnitOfWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19251:20)
+    at workLoopSync (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19190:13)
+    at renderRootSync (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19169:15)
+    at recoverFromConcurrentError (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:18786:28)
+    at performSyncWorkOnRoot (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:18932:28)
+[ 2604160ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:21608
+[ 2991728ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:21608
+[ 3346492ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:21608
+[ 3729697ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:3000/@vite/client:963
+[ 3731727ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3734766ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3737819ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3740865ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3743909ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3746959ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3750018ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3753083ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3756135ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3759212ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3762277ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3765390ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3768532ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3772098ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3776115ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3780780ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3788521ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3792869ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3797242ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3805288ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3812543ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3819819ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3827056ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3833883ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3838931ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3846856ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3851474ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3857718ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3865218ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3873279ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3880956ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3886952ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3894984ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3902371ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3909879ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3914547ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED @ http://127.0.0.1:3000/@vite/client:1034
+[ 3921110ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=138698b1:21608
+[ 3921594ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:8000/api/surveys/41d9dbf3-ece3-4758-a799-7ba7e7878dd3:0
+[ 3922620ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:8000/api/surveys/41d9dbf3-ece3-4758-a799-7ba7e7878dd3:0

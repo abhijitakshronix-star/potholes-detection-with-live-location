@@ -1,0 +1,188 @@
+- generic [ref=e4]:
+  - complementary [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - generic [ref=e12]:
+        - paragraph [ref=e13]: RoadWatch AI
+        - paragraph [ref=e14]: Road survey operations
+    - navigation [ref=e15]:
+      - link "Survey Tasks" [ref=e16] [cursor=pointer]:
+        - /url: /
+        - img [ref=e17]
+        - text: Survey Tasks
+      - link "Reports" [ref=e20] [cursor=pointer]:
+        - /url: /reports
+        - img [ref=e21]
+        - text: Reports
+      - link "System Setup" [ref=e24] [cursor=pointer]:
+        - /url: /system
+        - img [ref=e25]
+        - text: System Setup
+    - generic [ref=e29]:
+      - img [ref=e30]
+      - generic [ref=e33]:
+        - paragraph [ref=e34]: Hardware bridge
+        - paragraph [ref=e35]: Simulation mode active
+    - generic [ref=e36]:
+      - img [ref=e37]
+      - generic [ref=e40]:
+        - paragraph [ref=e41]: Government POC
+        - paragraph [ref=e42]: Engineer verification required
+  - generic [ref=e43]:
+    - banner [ref=e44]:
+      - generic [ref=e45]:
+        - generic [ref=e47]:
+          - paragraph [ref=e48]: Municipal engineering
+          - paragraph [ref=e49]: Road Survey Console
+        - link "New Survey" [ref=e50] [cursor=pointer]:
+          - /url: /surveys/new
+          - img [ref=e51]
+          - text: New Survey
+    - main [ref=e52]:
+      - generic [ref=e53]:
+        - generic [ref=e54]:
+          - generic [ref=e55]:
+            - link [ref=e56] [cursor=pointer]:
+              - /url: /
+              - img [ref=e57]
+            - generic [ref=e59]:
+              - paragraph [ref=e60]: RW-9992AEA0
+              - heading "Government Provenance Demo" [level=1] [ref=e146]
+          - generic [ref=e62]: completed
+        - list [ref=e64]:
+          - listitem [ref=e65]:
+            - button "Step 1 Task" [ref=e66] [cursor=pointer]:
+              - img [ref=e68]
+              - generic [ref=e70]:
+                - generic [ref=e71]: Step 1
+                - generic [ref=e72]: Task
+          - listitem [ref=e74]:
+            - button "Step 2 Route" [ref=e147] [cursor=pointer]:
+              - img [ref=e148]
+              - generic [ref=e77]:
+                - generic [ref=e78]: Step 2
+                - generic [ref=e79]: Route
+          - listitem [ref=e81]:
+            - button "Step 3 Capture" [ref=e150] [cursor=pointer]:
+              - img [ref=e151]
+              - generic [ref=e84]:
+                - generic [ref=e85]: Step 3
+                - generic [ref=e86]: Capture
+          - listitem [ref=e88]:
+            - button "Step 4 AI Analysis" [active] [ref=e153] [cursor=pointer]:
+              - img [ref=e154]
+              - generic [ref=e91]:
+                - generic [ref=e92]: Step 4
+                - generic [ref=e93]: AI Analysis
+          - listitem [ref=e95]:
+            - button "Step 5 Review" [ref=e156] [cursor=pointer]:
+              - img [ref=e157]
+              - generic [ref=e98]:
+                - generic [ref=e99]: Step 5
+                - generic [ref=e100]: Review
+          - listitem [ref=e102]:
+            - button "6 Step 6 Report" [ref=e103] [cursor=pointer]:
+              - generic [ref=e104]: "6"
+              - generic [ref=e105]:
+                - generic [ref=e106]: Step 6
+                - generic [ref=e107]: Report
+        - generic [ref=e170]:
+          - generic [ref=e171]:
+            - generic [ref=e172]:
+              - generic [ref=e173]:
+                - paragraph [ref=e174]: Real AI Analysis
+                - heading "AI is inspecting prepared demonstration footage" [level=2] [ref=e175]
+                - paragraph [ref=e176]: "This screen is driven by backend processing status: uploaded media, extracted frame count, model scan progress, route alignment, and current candidate findings."
+              - generic [ref=e177]: Completed
+            - generic [ref=e178]:
+              - generic [ref=e181]:
+                - generic [ref=e182]:
+                  - paragraph [ref=e183]: Source
+                  - paragraph [ref=e184]: Prepared Demo Video
+                - generic [ref=e185]:
+                  - paragraph [ref=e186]: Location
+                  - paragraph [ref=e187]: Planned Route Fallback
+                - generic [ref=e188]:
+                  - paragraph [ref=e189]: Detector
+                  - paragraph [ref=e190]: Real YOLO model
+              - generic [ref=e191]:
+                - generic [ref=e192]:
+                  - img [ref=e193]
+                  - generic [ref=e196]:
+                    - paragraph [ref=e197]: Processing Progress
+                    - heading "100.0%" [level=3] [ref=e198]
+                - paragraph [ref=e201]: AI road inspection is complete. Findings are ready for engineer review.
+                - generic [ref=e202]:
+                  - generic [ref=e203]:
+                    - generic [ref=e204]: Total frames
+                    - strong [ref=e205]: "15"
+                  - generic [ref=e206]:
+                    - generic [ref=e207]: Scanned
+                    - strong [ref=e208]: "15"
+                  - generic [ref=e209]:
+                    - generic [ref=e210]: Findings
+                    - strong [ref=e211]: "0"
+                - paragraph [ref=e212]: Findings shown during processing are live AI candidates. Final report counts are confirmed after duplicate merging.
+            - generic [ref=e213]:
+              - generic [ref=e215]:
+                - generic:
+                  - generic:
+                    - img
+                  - button "AI" [ref=e218] [cursor=pointer]:
+                    - generic [ref=e219]: AI
+                - generic [ref=e220]:
+                  - button "Zoom in" [ref=e221] [cursor=pointer]: +
+                  - button "Zoom out" [ref=e222] [cursor=pointer]: −
+              - generic [ref=e223]:
+                - generic [ref=e224]:
+                  - img [ref=e225]
+                  - generic [ref=e229]:
+                    - paragraph [ref=e230]: Route Coverage
+                    - heading "4.79 km analyzed" [level=3] [ref=e231]
+                - paragraph [ref=e232]: The teal line follows backend processing progress across the saved survey corridor. It is calculated from the same processed-frame status used by the AI worker.
+                - generic [ref=e233]:
+                  - paragraph [ref=e234]: FC Road, Pune, Maharashtra
+                  - paragraph [ref=e235]: to
+                  - paragraph [ref=e236]: Swargate, Pune, Maharashtra
+          - complementary [ref=e237]:
+            - generic [ref=e238]:
+              - generic [ref=e239]:
+                - img [ref=e240]
+                - generic [ref=e243]:
+                  - paragraph [ref=e244]: Live Worker Stages
+                  - heading "What is happening now" [level=3] [ref=e245]
+              - generic [ref=e246]:
+                - generic [ref=e248]:
+                  - img [ref=e249]
+                  - generic [ref=e252]:
+                    - paragraph [ref=e253]: Capture accepted
+                    - paragraph [ref=e254]: Uploaded road footage is stored against this survey task.
+                - generic [ref=e256]:
+                  - img [ref=e257]
+                  - generic [ref=e260]:
+                    - paragraph [ref=e261]: Frame extraction
+                    - paragraph [ref=e262]: Backend samples the road video at the configured inspection interval.
+                - generic [ref=e264]:
+                  - img [ref=e265]
+                  - generic [ref=e268]:
+                    - paragraph [ref=e269]: YOLO road scanning
+                    - paragraph [ref=e270]: The configured YOLO road-damage model checks each extracted frame.
+                - generic [ref=e272]:
+                  - img [ref=e273]
+                  - generic [ref=e276]:
+                    - paragraph [ref=e277]: GPS match and duplicate merge
+                    - paragraph [ref=e278]: Findings are mapped to the selected route and merged into unique defects.
+            - generic [ref=e279]:
+              - paragraph [ref=e280]: Evidence Provenance
+              - heading "Demonstration Evidence" [level=3] [ref=e281]
+              - generic [ref=e282]:
+                - paragraph [ref=e283]: Prepared demonstration road video
+                - paragraph [ref=e284]: Selected-route location fallback
+                - paragraph [ref=e285]: Configured YOLO road-damage model
+                - paragraph [ref=e286]: The footage was prepared before this survey task and is for workflow demonstration.
+                - paragraph [ref=e287]: Coordinates are interpolated along the selected route and were not measured by device GPS.
+              - generic [ref=e288]: "Decision status: Engineer Verification Required"
+            - generic [ref=e289]:
+              - paragraph [ref=e290]: Operator Note
+              - paragraph [ref=e291]: Counts and progress come from the backend survey record. Use the evidence provenance above to distinguish prepared demonstration inputs from uploaded field evidence.
+              - generic [ref=e292]: Keep this tab open during long CPU analysis. The page polls every few seconds until completion.

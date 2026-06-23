@@ -1,0 +1,26 @@
+INFO:     Started server process [28004]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     ('127.0.0.1', 61449) - "WebSocket /api/surveys/9a53f1b1-0bbd-421b-b8c1-1755e8e54fae/live-frames" [accepted]
+INFO:     connection open
+INFO:app.services.frame_broadcast_service:BROADCAST get_next_frame 9a53f1b1 got 248532 bytes
+INFO:app.services.frame_broadcast_service:BROADCAST get_next_frame 9a53f1b1 got 248289 bytes
+INFO:app.services.frame_broadcast_service:BROADCAST get_next_frame 9a53f1b1 got 247035 bytes
+INFO:app.services.frame_broadcast_service:BROADCAST get_next_frame 9a53f1b1 got 247991 bytes
+INFO:app.services.frame_broadcast_service:BROADCAST get_next_frame 9a53f1b1 got 245925 bytes
+INFO:app.services.frame_broadcast_service:BROADCAST get_next_frame 9a53f1b1 got 246988 bytes
+INFO:app.services.frame_broadcast_service:BROADCAST get_next_frame 9a53f1b1 got 242845 bytes
+INFO:app.services.frame_broadcast_service:BROADCAST get_next_frame 9a53f1b1 got 235717 bytes
+INFO:app.services.frame_broadcast_service:BROADCAST get_next_frame 9a53f1b1 got 245204 bytes
+INFO:app.services.frame_broadcast_service:BROADCAST get_next_frame 9a53f1b1 got 246822 bytes
+INFO:app.services.frame_broadcast_service:BROADCAST get_next_frame 9a53f1b1 got 247693 bytes
+INFO:app.services.frame_broadcast_service:BROADCAST get_next_frame 9a53f1b1 got 244973 bytes
+INFO:app.services.frame_broadcast_service:BROADCAST get_next_frame 9a53f1b1 got 239085 bytes
+INFO:app.services.frame_broadcast_service:BROADCAST get_next_frame 9a53f1b1 got 245303 bytes
+INFO:app.services.frame_broadcast_service:BROADCAST get_next_frame 9a53f1b1 got 245856 bytes
+INFO:app.services.frame_broadcast_service:BROADCAST finish_survey 9a53f1b1 q=<queue.Queue object at 0x000002B8FFBAC940>
+INFO:app.services.frame_broadcast_service:BROADCAST sentinel put qsize=1
+INFO:app.services.frame_broadcast_service:BROADCAST get_next_frame 9a53f1b1 got SENTINEL
+INFO:app.services.frame_broadcast_service:BROADCAST cleanup_survey 9a53f1b1
+INFO:     connection closed

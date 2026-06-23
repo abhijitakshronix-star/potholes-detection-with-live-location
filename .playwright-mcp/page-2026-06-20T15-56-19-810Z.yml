@@ -1,0 +1,278 @@
+- generic [ref=e4]:
+  - complementary [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - generic [ref=e12]:
+        - paragraph [ref=e13]: RoadWatch AI
+        - paragraph [ref=e14]: Municipal road intelligence
+    - navigation [ref=e15]:
+      - link "Dashboard" [ref=e16] [cursor=pointer]:
+        - /url: /
+        - img [ref=e17]
+        - text: Dashboard
+      - link "Upload Survey" [ref=e19] [cursor=pointer]:
+        - /url: /upload
+        - img [ref=e20]
+        - text: Upload Survey
+      - link "Map View" [active] [ref=e23] [cursor=pointer]:
+        - /url: /map
+        - img [ref=e24]
+        - text: Map View
+      - link "Defects" [ref=e26] [cursor=pointer]:
+        - /url: /defects
+        - img [ref=e27]
+        - text: Defects
+      - link "Reports" [ref=e29] [cursor=pointer]:
+        - /url: /reports
+        - img [ref=e30]
+        - text: Reports
+      - link "Repair Tasks" [ref=e33] [cursor=pointer]:
+        - /url: /repair-tasks
+        - img [ref=e34]
+        - text: Repair Tasks
+    - generic [ref=e36]:
+      - paragraph [ref=e37]: Deployment
+      - paragraph [ref=e38]: City of Riverton
+      - paragraph [ref=e39]: Public Works Admin
+    - generic [ref=e40]:
+      - generic [ref=e41]: AK
+      - generic [ref=e42]:
+        - paragraph [ref=e43]: Aarav Nair
+        - paragraph [ref=e44]: Road Inspector Lead
+      - img [ref=e45]
+  - generic [ref=e47]:
+    - banner [ref=e48]:
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - img [ref=e52]
+          - generic [ref=e54]: May 12 - May 18, 2025
+        - button "3" [ref=e55] [cursor=pointer]:
+          - img [ref=e56]
+          - generic [ref=e59]: "3"
+        - button [ref=e60] [cursor=pointer]:
+          - img [ref=e61]
+    - main [ref=e64]:
+      - generic [ref=e405]:
+        - generic [ref=e407]:
+          - heading "Map View" [level=1] [ref=e408]
+          - paragraph [ref=e409]: Filter, inspect, and dispatch defects directly from the geospatial operations workspace.
+        - generic [ref=e410]:
+          - complementary [ref=e411]:
+            - generic [ref=e412]:
+              - img [ref=e413]
+              - heading "Filters" [level=2] [ref=e415]
+            - generic [ref=e416]:
+              - generic [ref=e417]:
+                - generic [ref=e418]: Survey
+                - combobox "Survey" [ref=e419]:
+                  - option "Riverside Connector Inspection" [selected]
+                  - option "Pune Central Ward Sweep"
+              - generic [ref=e420]:
+                - generic [ref=e421]: Defect type
+                - combobox "Defect type" [ref=e422]:
+                  - option "All defect types" [selected]
+                  - option "Alligator Crack"
+                  - option "Transverse Crack"
+                  - option "Longitudinal Crack"
+                  - option "Pothole"
+                  - option "Faded Marking"
+                  - option "Waterlogging"
+                  - option "Damaged Manhole"
+                  - option "Failed Patch"
+              - generic [ref=e423]:
+                - generic [ref=e424]: Severity
+                - generic [ref=e425]:
+                  - generic [ref=e426]:
+                    - checkbox "high" [checked] [ref=e427]
+                    - generic [ref=e429]: high
+                  - generic [ref=e430]:
+                    - checkbox "medium" [checked] [ref=e431]
+                    - generic [ref=e433]: medium
+                  - generic [ref=e434]:
+                    - checkbox "low" [checked] [ref=e435]
+                    - generic [ref=e437]: low
+              - generic [ref=e438]:
+                - generic [ref=e439]: Status
+                - combobox "Status" [ref=e440]:
+                  - option "All statuses" [selected]
+                  - option "New"
+                  - option "Verified"
+                  - option "Assigned"
+                  - option "In Progress"
+                  - option "Repaired"
+                  - option "Closed"
+              - generic [ref=e441]:
+                - generic [ref=e442]: Ward
+                - combobox "Ward" [ref=e443]:
+                  - option "All wards" [selected]
+                  - option "Ward 11"
+                  - option "Ward 13"
+                  - option "Ward 12"
+              - button "Clear Filters" [ref=e444] [cursor=pointer]
+          - generic [ref=e445]:
+            - generic [ref=e449]:
+              - generic:
+                - generic:
+                  - img
+                - generic:
+                  - button [ref=e451] [cursor=pointer]
+                  - button [ref=e453] [cursor=pointer]
+                  - button [ref=e455] [cursor=pointer]
+                  - button [ref=e457] [cursor=pointer]
+                  - button [ref=e459] [cursor=pointer]
+                  - button [ref=e461] [cursor=pointer]
+                  - button [ref=e463] [cursor=pointer]
+                  - button [ref=e465] [cursor=pointer]
+                  - button [ref=e467] [cursor=pointer]
+                  - button [ref=e469] [cursor=pointer]
+                  - button [ref=e471] [cursor=pointer]
+                  - button [ref=e473] [cursor=pointer]
+                  - button [ref=e475] [cursor=pointer]
+                  - button [ref=e477] [cursor=pointer]
+                  - button [ref=e479] [cursor=pointer]
+                  - button [ref=e481] [cursor=pointer]
+                  - button [ref=e483] [cursor=pointer]
+                  - button [ref=e485] [cursor=pointer]
+                  - button [ref=e487] [cursor=pointer]
+                  - button [ref=e489] [cursor=pointer]
+                  - button [ref=e491] [cursor=pointer]
+                  - button [ref=e493] [cursor=pointer]
+                  - button [ref=e495] [cursor=pointer]
+                  - button [ref=e497] [cursor=pointer]
+                  - button [ref=e499] [cursor=pointer]
+              - generic [ref=e501]:
+                - button "Zoom in" [ref=e502] [cursor=pointer]: +
+                - button "Zoom out" [ref=e503] [cursor=pointer]: −
+            - generic [ref=e504]:
+              - generic [ref=e505]:
+                - generic [ref=e506]:
+                  - paragraph [ref=e507]: Detected Along Route
+                  - heading "Showing 25 defects" [level=2] [ref=e508]
+                - paragraph [ref=e509]: Sorted by captured time
+              - generic [ref=e510]:
+                - button "alligator_crack Alligator Crack Jun 19, 2026, 3:53 PM high" [ref=e511] [cursor=pointer]:
+                  - img "alligator_crack" [ref=e512]
+                  - generic [ref=e513]:
+                    - paragraph [ref=e514]: Alligator Crack
+                    - paragraph [ref=e515]: Jun 19, 2026, 3:53 PM
+                  - generic [ref=e517]: high
+                - button "transverse_crack Transverse Crack Jun 19, 2026, 3:52 PM low" [ref=e519] [cursor=pointer]:
+                  - img "transverse_crack" [ref=e520]
+                  - generic [ref=e521]:
+                    - paragraph [ref=e522]: Transverse Crack
+                    - paragraph [ref=e523]: Jun 19, 2026, 3:52 PM
+                  - generic [ref=e525]: low
+                - button "longitudinal_crack Longitudinal Crack Jun 19, 2026, 3:51 PM medium" [ref=e527] [cursor=pointer]:
+                  - img "longitudinal_crack" [ref=e528]
+                  - generic [ref=e529]:
+                    - paragraph [ref=e530]: Longitudinal Crack
+                    - paragraph [ref=e531]: Jun 19, 2026, 3:51 PM
+                  - generic [ref=e533]: medium
+                - button "pothole Pothole Jun 19, 2026, 3:50 PM high" [ref=e535] [cursor=pointer]:
+                  - img "pothole" [ref=e536]
+                  - generic [ref=e537]:
+                    - paragraph [ref=e538]: Pothole
+                    - paragraph [ref=e539]: Jun 19, 2026, 3:50 PM
+                  - generic [ref=e541]: high
+                - button "faded_marking Faded Marking Jun 19, 2026, 3:49 PM low" [ref=e543] [cursor=pointer]:
+                  - img "faded_marking" [ref=e544]
+                  - generic [ref=e545]:
+                    - paragraph [ref=e546]: Faded Marking
+                    - paragraph [ref=e547]: Jun 19, 2026, 3:49 PM
+                  - generic [ref=e549]: low
+                - button "waterlogging Waterlogging Jun 19, 2026, 3:48 PM low" [ref=e551] [cursor=pointer]:
+                  - img "waterlogging" [ref=e552]
+                  - generic [ref=e553]:
+                    - paragraph [ref=e554]: Waterlogging
+                    - paragraph [ref=e555]: Jun 19, 2026, 3:48 PM
+                  - generic [ref=e557]: low
+                - button "damaged_manhole Damaged Manhole Jun 19, 2026, 3:47 PM low" [ref=e559] [cursor=pointer]:
+                  - img "damaged_manhole" [ref=e560]
+                  - generic [ref=e561]:
+                    - paragraph [ref=e562]: Damaged Manhole
+                    - paragraph [ref=e563]: Jun 19, 2026, 3:47 PM
+                  - generic [ref=e565]: low
+                - button "failed_patch Failed Patch Jun 19, 2026, 3:46 PM low" [ref=e567] [cursor=pointer]:
+                  - img "failed_patch" [ref=e568]
+                  - generic [ref=e569]:
+                    - paragraph [ref=e570]: Failed Patch
+                    - paragraph [ref=e571]: Jun 19, 2026, 3:46 PM
+                  - generic [ref=e573]: low
+                - button "alligator_crack Alligator Crack Jun 19, 2026, 3:45 PM high" [ref=e575] [cursor=pointer]:
+                  - img "alligator_crack" [ref=e576]
+                  - generic [ref=e577]:
+                    - paragraph [ref=e578]: Alligator Crack
+                    - paragraph [ref=e579]: Jun 19, 2026, 3:45 PM
+                  - generic [ref=e581]: high
+                - button "transverse_crack Transverse Crack Jun 19, 2026, 3:44 PM low" [ref=e583] [cursor=pointer]:
+                  - img "transverse_crack" [ref=e584]
+                  - generic [ref=e585]:
+                    - paragraph [ref=e586]: Transverse Crack
+                    - paragraph [ref=e587]: Jun 19, 2026, 3:44 PM
+                  - generic [ref=e589]: low
+          - generic [ref=e592]:
+            - generic [ref=e593]:
+              - generic [ref=e594]:
+                - paragraph [ref=e595]: Defect Details
+                - heading "Alligator Crack" [level=3] [ref=e596]
+              - generic [ref=e598]: RW-9C6A237B
+            - generic [ref=e599]:
+              - img "alligator_crack" [ref=e600]
+              - generic [ref=e601]:
+                - generic [ref=e602]:
+                  - paragraph [ref=e603]: Confidence
+                  - paragraph [ref=e604]: 80%
+                - generic [ref=e605]:
+                  - paragraph [ref=e606]: Severity
+                  - generic [ref=e607]: high
+                - generic [ref=e609]:
+                  - paragraph [ref=e610]: Status
+                  - generic [ref=e611]: Verified
+              - generic [ref=e613]:
+                - generic [ref=e614]:
+                  - paragraph [ref=e615]: GPS Coordinates
+                  - paragraph [ref=e616]: 18.537500, 73.844400
+                  - paragraph [ref=e617]: Captured Jun 19, 2026, 3:53 PM
+                - button [ref=e618] [cursor=pointer]:
+                  - img [ref=e619]
+              - generic [ref=e622]:
+                - paragraph [ref=e623]: Repair Workflow
+                - generic [ref=e624]:
+                  - generic [ref=e625]:
+                    - generic [ref=e626]: "1"
+                    - generic [ref=e627]:
+                      - paragraph [ref=e628]: New
+                      - paragraph [ref=e629]: Completed
+                  - generic [ref=e630]:
+                    - generic [ref=e631]: "2"
+                    - generic [ref=e632]:
+                      - paragraph [ref=e633]: Verified
+                      - paragraph [ref=e634]: Current state
+                  - generic [ref=e635]:
+                    - generic [ref=e636]: "3"
+                    - generic [ref=e637]:
+                      - paragraph [ref=e638]: Assigned
+                      - paragraph [ref=e639]: Pending
+                  - generic [ref=e640]:
+                    - generic [ref=e641]: "4"
+                    - generic [ref=e642]:
+                      - paragraph [ref=e643]: In Progress
+                      - paragraph [ref=e644]: Pending
+                  - generic [ref=e645]:
+                    - generic [ref=e646]: "5"
+                    - generic [ref=e647]:
+                      - paragraph [ref=e648]: Repaired
+                      - paragraph [ref=e649]: Pending
+                  - generic [ref=e650]:
+                    - generic [ref=e651]: "6"
+                    - generic [ref=e652]:
+                      - paragraph [ref=e653]: Closed
+                      - paragraph [ref=e654]: Pending
+            - generic [ref=e656]:
+              - link "View Frame" [ref=e657] [cursor=pointer]:
+                - /url: http://localhost:8000/uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_025.jpg
+                - img [ref=e658]
+                - text: View Frame
+              - button "Create Task" [ref=e662] [cursor=pointer]:
+                - img [ref=e663]
+                - text: Create Task

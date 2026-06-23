@@ -1,0 +1,233 @@
+- generic [ref=e4]:
+  - complementary [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - generic [ref=e12]:
+        - paragraph [ref=e13]: RoadWatch AI
+        - paragraph [ref=e14]: Municipal road intelligence
+    - navigation [ref=e15]:
+      - link "Dashboard" [ref=e16] [cursor=pointer]:
+        - /url: /
+        - img [ref=e17]
+        - text: Dashboard
+      - link "Upload Survey" [ref=e19] [cursor=pointer]:
+        - /url: /upload
+        - img [ref=e20]
+        - text: Upload Survey
+      - link "Map View" [ref=e23] [cursor=pointer]:
+        - /url: /map
+        - img [ref=e24]
+        - text: Map View
+      - link "Defects" [ref=e26] [cursor=pointer]:
+        - /url: /defects
+        - img [ref=e27]
+        - text: Defects
+      - link "Reports" [ref=e29] [cursor=pointer]:
+        - /url: /reports
+        - img [ref=e30]
+        - text: Reports
+      - link "Repair Tasks" [active] [ref=e33] [cursor=pointer]:
+        - /url: /repair-tasks
+        - img [ref=e34]
+        - text: Repair Tasks
+    - generic [ref=e36]:
+      - paragraph [ref=e37]: Deployment
+      - paragraph [ref=e38]: City of Riverton
+      - paragraph [ref=e39]: Public Works Admin
+    - generic [ref=e40]:
+      - generic [ref=e41]: AK
+      - generic [ref=e42]:
+        - paragraph [ref=e43]: Aarav Nair
+        - paragraph [ref=e44]: Road Inspector Lead
+      - img [ref=e45]
+  - generic [ref=e47]:
+    - banner [ref=e48]:
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - img [ref=e52]
+          - generic [ref=e54]: May 12 - May 18, 2025
+        - button "3" [ref=e55] [cursor=pointer]:
+          - img [ref=e56]
+          - generic [ref=e59]: "3"
+        - button [ref=e60] [cursor=pointer]:
+          - img [ref=e61]
+    - main [ref=e64]:
+      - generic [ref=e694]:
+        - generic [ref=e696]:
+          - heading "Repair Tasks" [level=1] [ref=e697]
+          - paragraph [ref=e698]: Assign contractors, update workflow state, and attach before or after repair evidence from one repair operations board.
+        - generic [ref=e699]:
+          - generic [ref=e700]:
+            - generic [ref=e702]:
+              - generic [ref=e703]:
+                - generic [ref=e704]: Status
+                - combobox "Status" [ref=e705]:
+                  - option "All statuses" [selected]
+                  - option "New"
+                  - option "Verified"
+                  - option "Assigned"
+                  - option "In Progress"
+                  - option "Repaired"
+                  - option "Closed"
+              - generic [ref=e706]:
+                - generic [ref=e707]: Priority
+                - combobox "Priority" [ref=e708]:
+                  - option "All priorities" [selected]
+                  - option "Urgent"
+                  - option "High"
+                  - option "Medium"
+                  - option "Low"
+            - generic [ref=e709]:
+              - button "Task 81D593DB Alligator Crack Contractor Not assigned · Due Not available Verified high" [ref=e710] [cursor=pointer]:
+                - generic [ref=e711]:
+                  - generic [ref=e712]:
+                    - paragraph [ref=e713]: Task 81D593DB
+                    - heading "Alligator Crack" [level=3] [ref=e714]
+                    - paragraph [ref=e715]: Contractor Not assigned · Due Not available
+                  - generic [ref=e716]:
+                    - generic [ref=e717]: Verified
+                    - generic [ref=e718]: high
+              - button "Task FA238DC0 Pothole Contractor CivicWorks Batch 3 · Due Jun 30, 2026 Repaired high" [ref=e720] [cursor=pointer]:
+                - generic [ref=e721]:
+                  - generic [ref=e722]:
+                    - paragraph [ref=e723]: Task FA238DC0
+                    - heading "Pothole" [level=3] [ref=e724]
+                    - paragraph [ref=e725]: Contractor CivicWorks Batch 3 · Due Jun 30, 2026
+                  - generic [ref=e726]:
+                    - generic [ref=e727]: Repaired
+                    - generic [ref=e728]: high
+              - button "Task 4D96165C Pothole Contractor CivicWorks Batch 2 · Due Jun 29, 2026 Assigned high" [ref=e730] [cursor=pointer]:
+                - generic [ref=e731]:
+                  - generic [ref=e732]:
+                    - paragraph [ref=e733]: Task 4D96165C
+                    - heading "Pothole" [level=3] [ref=e734]
+                    - paragraph [ref=e735]: Contractor CivicWorks Batch 2 · Due Jun 29, 2026
+                  - generic [ref=e736]:
+                    - generic [ref=e737]: Assigned
+                    - generic [ref=e738]: high
+              - button "Task 7DC2E823 Damaged Manhole Contractor CivicWorks Batch 1 · Due Jun 28, 2026 Closed high" [ref=e740] [cursor=pointer]:
+                - generic [ref=e741]:
+                  - generic [ref=e742]:
+                    - paragraph [ref=e743]: Task 7DC2E823
+                    - heading "Damaged Manhole" [level=3] [ref=e744]
+                    - paragraph [ref=e745]: Contractor CivicWorks Batch 1 · Due Jun 28, 2026
+                  - generic [ref=e746]:
+                    - generic [ref=e747]: Closed
+                    - generic [ref=e748]: high
+              - button "Task 88B6B5B6 Pothole Contractor CivicWorks Batch 3 · Due Jun 27, 2026 New high" [ref=e750] [cursor=pointer]:
+                - generic [ref=e751]:
+                  - generic [ref=e752]:
+                    - paragraph [ref=e753]: Task 88B6B5B6
+                    - heading "Pothole" [level=3] [ref=e754]
+                    - paragraph [ref=e755]: Contractor CivicWorks Batch 3 · Due Jun 27, 2026
+                  - generic [ref=e756]:
+                    - generic [ref=e757]: New
+                    - generic [ref=e758]: high
+              - button "Task D39BA6F5 Alligator Crack Contractor CivicWorks Batch 1 · Due Jul 1, 2026 In Progress high" [ref=e760] [cursor=pointer]:
+                - generic [ref=e761]:
+                  - generic [ref=e762]:
+                    - paragraph [ref=e763]: Task D39BA6F5
+                    - heading "Alligator Crack" [level=3] [ref=e764]
+                    - paragraph [ref=e765]: Contractor CivicWorks Batch 1 · Due Jul 1, 2026
+                  - generic [ref=e766]:
+                    - generic [ref=e767]: In Progress
+                    - generic [ref=e768]: high
+              - button "Task B7B1B0A8 Pothole Contractor CivicWorks Batch 2 · Due Jun 26, 2026 New high" [ref=e770] [cursor=pointer]:
+                - generic [ref=e771]:
+                  - generic [ref=e772]:
+                    - paragraph [ref=e773]: Task B7B1B0A8
+                    - heading "Pothole" [level=3] [ref=e774]
+                    - paragraph [ref=e775]: Contractor CivicWorks Batch 2 · Due Jun 26, 2026
+                  - generic [ref=e776]:
+                    - generic [ref=e777]: New
+                    - generic [ref=e778]: high
+              - button "Task 0CA5A46A Pothole Contractor CivicWorks Batch 1 · Due Jun 25, 2026 Repaired high" [ref=e780] [cursor=pointer]:
+                - generic [ref=e781]:
+                  - generic [ref=e782]:
+                    - paragraph [ref=e783]: Task 0CA5A46A
+                    - heading "Pothole" [level=3] [ref=e784]
+                    - paragraph [ref=e785]: Contractor CivicWorks Batch 1 · Due Jun 25, 2026
+                  - generic [ref=e786]:
+                    - generic [ref=e787]: Repaired
+                    - generic [ref=e788]: high
+              - button "Task 5A7D967C Pothole Contractor CivicWorks Batch 3 · Due Jun 24, 2026 Assigned high" [ref=e790] [cursor=pointer]:
+                - generic [ref=e791]:
+                  - generic [ref=e792]:
+                    - paragraph [ref=e793]: Task 5A7D967C
+                    - heading "Pothole" [level=3] [ref=e794]
+                    - paragraph [ref=e795]: Contractor CivicWorks Batch 3 · Due Jun 24, 2026
+                  - generic [ref=e796]:
+                    - generic [ref=e797]: Assigned
+                    - generic [ref=e798]: high
+              - button "Task E6CD30B4 Damaged Manhole Contractor CivicWorks Batch 2 · Due Jun 23, 2026 Closed high" [ref=e800] [cursor=pointer]:
+                - generic [ref=e801]:
+                  - generic [ref=e802]:
+                    - paragraph [ref=e803]: Task E6CD30B4
+                    - heading "Damaged Manhole" [level=3] [ref=e804]
+                    - paragraph [ref=e805]: Contractor CivicWorks Batch 2 · Due Jun 23, 2026
+                  - generic [ref=e806]:
+                    - generic [ref=e807]: Closed
+                    - generic [ref=e808]: high
+              - button "Task A08F4420 Pothole Contractor CivicWorks Batch 1 · Due Jun 22, 2026 New high" [ref=e810] [cursor=pointer]:
+                - generic [ref=e811]:
+                  - generic [ref=e812]:
+                    - paragraph [ref=e813]: Task A08F4420
+                    - heading "Pothole" [level=3] [ref=e814]
+                    - paragraph [ref=e815]: Contractor CivicWorks Batch 1 · Due Jun 22, 2026
+                  - generic [ref=e816]:
+                    - generic [ref=e817]: New
+                    - generic [ref=e818]: high
+          - generic [ref=e820]:
+            - generic [ref=e821]:
+              - generic [ref=e822]:
+                - paragraph [ref=e823]: Task Editor
+                - heading "Alligator Crack" [level=3] [ref=e824]
+                - paragraph [ref=e825]: Defect ID 9C6A237B
+              - generic [ref=e826]:
+                - generic [ref=e827]: high
+                - generic [ref=e829]: Verified
+            - generic [ref=e830]:
+              - generic [ref=e831]:
+                - generic [ref=e832]: Assigned to
+                - textbox "Assigned to" [ref=e833]
+              - generic [ref=e834]:
+                - generic [ref=e835]: Contractor
+                - textbox "Contractor" [ref=e836]
+              - generic [ref=e837]:
+                - generic [ref=e838]: Priority
+                - combobox "Priority" [ref=e839]:
+                  - option "urgent"
+                  - option "high" [selected]
+                  - option "medium"
+                  - option "low"
+              - generic [ref=e840]:
+                - generic [ref=e841]: Status
+                - combobox "Status" [ref=e842]:
+                  - option "New"
+                  - option "Verified" [selected]
+                  - option "Assigned"
+                  - option "In Progress"
+                  - option "Repaired"
+                  - option "Closed"
+              - generic [ref=e843]:
+                - generic [ref=e844]: Due date
+                - textbox "Due date" [ref=e845]
+            - generic [ref=e846]:
+              - generic [ref=e847]: Remarks
+              - textbox "Remarks" [ref=e848]: Created from map detail panel.
+            - generic [ref=e849]:
+              - generic [ref=e850]:
+                - generic [ref=e851]: Upload before image
+                - button "Upload before image No before image uploaded yet" [ref=e852]
+                - generic [ref=e853]:
+                  - img [ref=e854]
+                  - text: No before image uploaded yet
+              - generic [ref=e858]:
+                - generic [ref=e859]: Upload after image
+                - button "Upload after image No after image uploaded yet" [ref=e860]
+                - generic [ref=e861]:
+                  - img [ref=e862]
+                  - text: No after image uploaded yet
+            - button "Save Task Updates" [ref=e866] [cursor=pointer]:
+              - img [ref=e867]
+              - text: Save Task Updates

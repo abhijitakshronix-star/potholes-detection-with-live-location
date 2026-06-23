@@ -1,0 +1,48 @@
+- generic [ref=e4]:
+  - complementary [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - generic [ref=e12]:
+        - paragraph [ref=e13]: RoadWatch AI
+        - paragraph [ref=e14]: Road survey operations
+    - navigation [ref=e15]:
+      - link "Survey Tasks" [ref=e16] [cursor=pointer]:
+        - /url: /
+        - img [ref=e17]
+        - text: Survey Tasks
+      - link "Reports" [ref=e20] [cursor=pointer]:
+        - /url: /reports
+        - img [ref=e21]
+        - text: Reports
+      - link "System Setup" [ref=e24] [cursor=pointer]:
+        - /url: /system
+        - img [ref=e25]
+        - text: System Setup
+    - generic [ref=e29]:
+      - img [ref=e30]
+      - generic [ref=e33]:
+        - paragraph [ref=e34]: Hardware bridge
+        - paragraph [ref=e35]: Simulation mode active
+    - generic [ref=e36]:
+      - img [ref=e37]
+      - generic [ref=e40]:
+        - paragraph [ref=e41]: Government POC
+        - paragraph [ref=e42]: Engineer verification required
+  - generic [ref=e43]:
+    - banner [ref=e44]:
+      - generic [ref=e45]:
+        - generic [ref=e47]:
+          - paragraph [ref=e48]: Municipal engineering
+          - paragraph [ref=e49]: Road Survey Console
+        - link "New Survey" [ref=e50] [cursor=pointer]:
+          - /url: /surveys/new
+          - img [ref=e51]
+          - text: New Survey
+    - main [ref=e52]:
+      - generic [ref=e53]:
+        - generic [ref=e55]:
+          - heading "Map View" [level=1] [ref=e56]
+          - paragraph [ref=e57]: Filter, inspect, and dispatch defects directly from the geospatial operations workspace.
+        - generic [ref=e58]:
+          - heading "No mapped defects found" [level=3] [ref=e59]
+          - paragraph [ref=e60]: Try loading the demo dataset or adjusting the selected survey and filter criteria.

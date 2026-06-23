@@ -1,0 +1,128 @@
+- generic [ref=e4]:
+  - complementary [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - generic [ref=e12]:
+        - paragraph [ref=e13]: RoadWatch AI
+        - paragraph [ref=e14]: Municipal road intelligence
+    - navigation [ref=e15]:
+      - link "Dashboard" [ref=e16] [cursor=pointer]:
+        - /url: /
+        - img [ref=e17]
+        - text: Dashboard
+      - link "Upload Survey" [ref=e19] [cursor=pointer]:
+        - /url: /upload
+        - img [ref=e20]
+        - text: Upload Survey
+      - link "Map View" [ref=e23] [cursor=pointer]:
+        - /url: /map
+        - img [ref=e24]
+        - text: Map View
+      - link "Defects" [ref=e26] [cursor=pointer]:
+        - /url: /defects
+        - img [ref=e27]
+        - text: Defects
+      - link "Reports" [ref=e29] [cursor=pointer]:
+        - /url: /reports
+        - img [ref=e30]
+        - text: Reports
+      - link "Repair Tasks" [ref=e33] [cursor=pointer]:
+        - /url: /repair-tasks
+        - img [ref=e34]
+        - text: Repair Tasks
+    - generic [ref=e36]:
+      - paragraph [ref=e37]: Deployment
+      - paragraph [ref=e38]: City of Riverton
+      - paragraph [ref=e39]: Public Works Admin
+    - generic [ref=e40]:
+      - generic [ref=e41]: AK
+      - generic [ref=e42]:
+        - paragraph [ref=e43]: Aarav Nair
+        - paragraph [ref=e44]: Road Inspector Lead
+      - img [ref=e45]
+  - generic [ref=e47]:
+    - banner [ref=e48]:
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - img [ref=e52]
+          - generic [ref=e54]: May 12 - May 18, 2025
+        - button "3" [ref=e55] [cursor=pointer]:
+          - img [ref=e56]
+          - generic [ref=e59]: "3"
+        - button [ref=e60] [cursor=pointer]:
+          - img [ref=e61]
+    - main [ref=e64]:
+      - generic [ref=e380]:
+        - generic [ref=e382]:
+          - heading "Upload Survey" [level=1] [ref=e383]
+          - paragraph [ref=e384]: Create a survey run from road footage, single-image evidence, and optional GPS telemetry. The processing service will handle the rest.
+        - generic [ref=e385]:
+          - generic [ref=e386]:
+            - generic [ref=e387]:
+              - paragraph [ref=e388]: Survey Intake
+              - heading "Upload survey footage for defect detection" [level=2] [ref=e389]
+              - paragraph [ref=e390]: Videos are sampled frame by frame, aligned to GPS telemetry when available, and turned into map-ready defect records.
+            - generic [ref=e391]:
+              - generic [ref=e392]:
+                - generic [ref=e393]: Survey title
+                - textbox "Survey title" [ref=e394]: QA Real Use Case Upload
+              - generic [ref=e395]:
+                - generic [ref=e396]: Optional GPS CSV
+                - button "Optional GPS CSV" [ref=e397]
+            - generic [ref=e398]:
+              - generic [ref=e399]: Survey description
+              - textbox "Survey description" [ref=e400]: Uploaded from QA to validate single-image processing with GPS telemetry.
+            - generic [ref=e401]:
+              - generic [ref=e402]:
+                - generic [ref=e403]: Road video
+                - button "Road video" [ref=e404]
+              - generic [ref=e405]:
+                - generic [ref=e406]: Single inspection image
+                - button "Single inspection image" [ref=e407]
+            - generic [ref=e408]:
+              - generic [ref=e410]:
+                - img [ref=e412]
+                - generic [ref=e415]:
+                  - paragraph [ref=e416]: Video
+                  - paragraph [ref=e417]: No file selected
+              - generic [ref=e419]:
+                - img [ref=e421]
+                - generic [ref=e425]:
+                  - paragraph [ref=e426]: Image
+                  - paragraph [ref=e427]: 5b71e98b-e7a4-4fdb-84d5-32e07add62b4_001.jpg
+              - generic [ref=e429]:
+                - img [ref=e431]
+                - generic [ref=e435]:
+                  - paragraph [ref=e436]: GPS
+                  - paragraph [ref=e437]: sample_gps.csv
+            - generic [ref=e438]:
+              - button "Start Processing" [ref=e439] [cursor=pointer]:
+                - img [ref=e468]
+                - text: Start Processing
+              - button "Load Demo Dataset" [ref=e443] [cursor=pointer]:
+                - img [ref=e444]
+                - text: Load Demo Dataset
+          - generic [ref=e451]:
+            - generic [ref=e452]:
+              - paragraph [ref=e453]: Processing Status
+              - heading "Latest survey pipeline" [level=3] [ref=e454]
+              - generic [ref=e471]:
+                - generic [ref=e472]:
+                  - paragraph [ref=e473]: Status
+                  - paragraph [ref=e474]: processing
+                - generic [ref=e475]:
+                  - generic [ref=e476]:
+                    - paragraph [ref=e477]: Frames
+                    - paragraph [ref=e478]: "0"
+                  - generic [ref=e479]:
+                    - paragraph [ref=e480]: Processed
+                    - paragraph [ref=e481]: "0"
+                  - generic [ref=e482]:
+                    - paragraph [ref=e483]: Defects
+                    - paragraph [ref=e484]: "0"
+            - generic [ref=e456]:
+              - paragraph [ref=e457]: What Happens Next
+              - generic [ref=e458]:
+                - paragraph [ref=e461]: Frames are extracted at the configured one-second interval.
+                - paragraph [ref=e464]: Mock or YOLO detections are attached to the closest GPS points.
+                - paragraph [ref=e467]: Duplicates are merged and severity is computed before persistence.

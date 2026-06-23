@@ -1,0 +1,12 @@
+{
+  "trained_at_utc": "2026-06-22T04:21:29.602861+00:00",
+  "dataset_yaml": "datasets\\rdd2022\\yolo\\india-pilot\\dataset.yaml",
+  "base_weights": "yolov8n.pt",
+  "epochs": 8,
+  "imgsz": 640,
+  "batch": 4,
+  "device": "cpu",
+  "run_directory": "backend\\training_runs\\rdd2022-india-pilot-baseline",
+  "best_weights": "backend\\training_runs\\rdd2022-india-pilot-baseline\\weights\\best.pt",
+  "integrated_weights": "D:\\antigravity end to end project\\pothole detection\\backend\\app\\ai\\weights\\best.pt"
+}

@@ -1,0 +1,310 @@
+INFO:     Started server process [8264]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     127.0.0.1:55073 - "GET /health HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://router.project-osrm.org/route/v1/driving/73.8677,18.4575;73.8247,18.5526?overview=full&geometries=geojson&steps=true "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:54739 - "POST /api/routes/plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60745 - "OPTIONS /api/routes/plan HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://router.project-osrm.org/route/v1/driving/73.8677,18.4575;73.8247,18.5526?overview=full&geometries=geojson&steps=true "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:60745 - "POST /api/routes/plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60745 - "OPTIONS /api/surveys/6c5d6a31-6cf5-4217-84d6-8d3a78d6fd96/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60745 - "PATCH /api/surveys/6c5d6a31-6cf5-4217-84d6-8d3a78d6fd96/route HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:53199 - "GET /api/system/report-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60745 - "GET /api/surveys/6c5d6a31-6cf5-4217-84d6-8d3a78d6fd96 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:60745 - "GET /api/surveys/6c5d6a31-6cf5-4217-84d6-8d3a78d6fd96 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62356 - "GET /api/system/inspection-capability HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=ka&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:62356 - "GET /api/routes/search?q=ka HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=un&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:62356 - "GET /api/routes/search?q=un HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=uni&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49670 - "GET /api/routes/search?q=uni HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=unic&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58980 - "GET /api/routes/search?q=unic HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=unice&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:62356 - "GET /api/routes/search?q=unice HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=uni&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58980 - "GET /api/routes/search?q=uni HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=univ&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58980 - "GET /api/routes/search?q=univ HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=unive&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:62356 - "GET /api/routes/search?q=unive HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=univers&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58980 - "GET /api/routes/search?q=univers HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=univer&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49670 - "GET /api/routes/search?q=univer HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=universi&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58980 - "GET /api/routes/search?q=universi HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=universit&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58980 - "GET /api/routes/search?q=universit HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://router.project-osrm.org/route/v1/driving/73.8677,18.4575;73.8247,18.5526?overview=full&geometries=geojson&steps=true "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:58980 - "POST /api/routes/plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58980 - "PATCH /api/surveys/6c5d6a31-6cf5-4217-84d6-8d3a78d6fd96/route HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:52736 - "GET /api/system/report-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50595 - "GET /api/surveys/6c5d6a31-6cf5-4217-84d6-8d3a78d6fd96 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:63457 - "GET /api/system/inspection-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51396 - "GET /api/surveys/6c5d6a31-6cf5-4217-84d6-8d3a78d6fd96 HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:51396 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51396 - "GET /api/system/inspection-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51396 - "GET /api/system/report-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51396 - "OPTIONS /api/surveys/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64763 - "POST /api/surveys/tasks HTTP/1.1" 201 Created
+INFO:     127.0.0.1:64763 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621 HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=ka&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:64763 - "GET /api/routes/search?q=ka HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=katr&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:51396 - "GET /api/routes/search?q=katr HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=katra&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:51396 - "GET /api/routes/search?q=katra HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=kat&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:64763 - "GET /api/routes/search?q=kat HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=katraj&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:64763 - "GET /api/routes/search?q=katraj HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=un&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49280 - "GET /api/routes/search?q=un HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=uni&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49280 - "GET /api/routes/search?q=uni HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=univ&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:64205 - "GET /api/routes/search?q=univ HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=unive&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49280 - "GET /api/routes/search?q=unive HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=univer&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49280 - "GET /api/routes/search?q=univer HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://router.project-osrm.org/route/v1/driving/73.8677,18.4575;73.8247,18.5526?overview=full&geometries=geojson&steps=true "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49280 - "POST /api/routes/plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49280 - "OPTIONS /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49280 - "PATCH /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55509 - "GET /api/surveys/400d53d8-c94d-4e6e-9d4e-2b42030b812d HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55509 - "GET /api/system/inspection-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55509 - "GET /api/system/report-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55509 - "GET /api/surveys/400d53d8-c94d-4e6e-9d4e-2b42030b812d HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:55509 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64583 - "POST /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621/capture/upload HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:64583 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64583 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57924 - "GET /uploads/surveys/videos/asset_20260622191733_9b4f28ad.mp4 HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:64583 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64583 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64583 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64583 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64583 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64583 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60065 - "GET /api/reports/3ad21f92-498c-4e22-a2d3-e54cec20a621 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49764 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58762 - "GET /uploads/evidence/3ad21f92-498c-4e22-a2d3-e54cec20a621/defect_00018_00.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49219 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54221 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52304 - "GET /api/system/inspection-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54597 - "GET /api/map/defects?survey_id=3ad21f92-498c-4e22-a2d3-e54cec20a621 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54597 - "GET /api/defects?survey_id=3ad21f92-498c-4e22-a2d3-e54cec20a621 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54597 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54597 - "GET /api/defects/7c1ebe3f-92b9-468b-a33a-5b524bdf2809 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58693 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58693 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58693 - "GET /api/system/report-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51695 - "GET /api/system/inspection-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58693 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58693 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51695 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58693 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51695 - "GET /api/reports/3ad21f92-498c-4e22-a2d3-e54cec20a621 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65240 - "GET /uploads/annotated_frames/annotated_3ad21f92-498c-4e22-a2d3-e54cec20a621.mp4 HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:64718 - "GET /uploads/annotated_frames/annotated_3ad21f92-498c-4e22-a2d3-e54cec20a621.mp4 HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:64718 - "GET /uploads/annotated_frames/annotated_3ad21f92-498c-4e22-a2d3-e54cec20a621.mp4 HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:52889 - "GET /uploads/surveys/videos/asset_20260622191733_9b4f28ad.mp4 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53187 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52761 - "GET /api/system/report-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53187 - "GET /api/system/inspection-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53187 - "OPTIONS /api/surveys/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53187 - "POST /api/surveys/tasks HTTP/1.1" 201 Created
+INFO:     127.0.0.1:53187 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=si&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:57598 - "GET /api/routes/search?q=si HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=sh&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:57598 - "GET /api/routes/search?q=sh HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=si&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:57598 - "GET /api/routes/search?q=si HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=sin&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:57598 - "GET /api/routes/search?q=sin HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=sing&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49283 - "GET /api/routes/search?q=sing HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=singh&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:60744 - "GET /api/routes/search?q=singh HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=singhg&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:60744 - "GET /api/routes/search?q=singhg HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=singhga&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49283 - "GET /api/routes/search?q=singhga HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=singhgas&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:60744 - "GET /api/routes/search?q=singhgas HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=singhga&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:60744 - "GET /api/routes/search?q=singhga HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=singhgad&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:60744 - "GET /api/routes/search?q=singhgad HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=ka&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:61713 - "GET /api/routes/search?q=ka HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=kat&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:61713 - "GET /api/routes/search?q=kat HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=katr&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:61713 - "GET /api/routes/search?q=katr HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=katra&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:61713 - "GET /api/routes/search?q=katra HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=katraj&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:61713 - "GET /api/routes/search?q=katraj HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61713 - "OPTIONS /api/routes/plan HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://router.project-osrm.org/route/v1/driving/73.8387002,18.4628967;73.8677,18.4575?overview=full&geometries=geojson&steps=true "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:61713 - "POST /api/routes/plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61713 - "OPTIONS /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61713 - "PATCH /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63716 - "POST /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b/capture/upload HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:63716 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63716 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49876 - "GET /uploads/surveys/videos/asset_20260622192817_5f1eb966.mp4 HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:63716 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63716 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63716 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63716 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63716 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65043 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63716 - "GET /api/reports/65e276da-a28d-45cd-95f4-1d4ba10a559b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64009 - "GET /uploads/evidence/65e276da-a28d-45cd-95f4-1d4ba10a559b/defect_00018_00.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51322 - "GET /uploads/annotated_frames/annotated_65e276da-a28d-45cd-95f4-1d4ba10a559b.mp4 HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:52980 - "GET /uploads/annotated_frames/annotated_65e276da-a28d-45cd-95f4-1d4ba10a559b.mp4 HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:52980 - "GET /uploads/annotated_frames/annotated_65e276da-a28d-45cd-95f4-1d4ba10a559b.mp4 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:52980 - "GET /uploads/annotated_frames/annotated_65e276da-a28d-45cd-95f4-1d4ba10a559b.mp4 HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:60614 - "GET /uploads/surveys/videos/asset_20260622192817_5f1eb966.mp4 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62073 - "GET /uploads/annotated_frames/annotated_65e276da-a28d-45cd-95f4-1d4ba10a559b.mp4 HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63108 - "GET /api/system/report-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61548 - "GET /api/system/report-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60616 - "GET /api/system/inspection-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62248 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49388 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55993 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55151 - "GET /api/system/inspection-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49670 - "GET /api/reports/3ad21f92-498c-4e22-a2d3-e54cec20a621 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56657 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59720 - "GET /api/reports/65e276da-a28d-45cd-95f4-1d4ba10a559b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54232 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59457 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63108 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60616 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57213 - "GET /uploads/evidence/3ad21f92-498c-4e22-a2d3-e54cec20a621/defect_00018_00.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:50963 - "GET /uploads/evidence/65e276da-a28d-45cd-95f4-1d4ba10a559b/defect_00018_00.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:58258 - "GET /api/system/report-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56957 - "GET /api/system/inspection-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58118 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54922 - "GET /api/system/report-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63849 - "GET /api/system/inspection-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63142 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52194 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60521 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50736 - "GET /api/reports/3ad21f92-498c-4e22-a2d3-e54cec20a621 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60137 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58168 - "GET /api/reports/65e276da-a28d-45cd-95f4-1d4ba10a559b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51479 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58118 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63142 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64394 - "GET /api/system/report-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64583 - "GET /api/system/inspection-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57315 - "GET /api/system/report-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51678 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53468 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56576 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56863 - "GET /api/reports/3ad21f92-498c-4e22-a2d3-e54cec20a621 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56814 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52964 - "GET /api/system/inspection-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63574 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53734 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63850 - "GET /api/reports/65e276da-a28d-45cd-95f4-1d4ba10a559b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64583 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57315 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62786 - "GET /api/system/report-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54195 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61995 - "GET /api/reports/65e276da-a28d-45cd-95f4-1d4ba10a559b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64983 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61663 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62786 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53002 - "GET /api/system/inspection-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62356 - "GET /api/system/report-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49798 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61726 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51657 - "GET /api/reports/3ad21f92-498c-4e22-a2d3-e54cec20a621 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52495 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62827 - "GET /api/system/inspection-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62356 - "GET /api/surveys/3ad21f92-498c-4e22-a2d3-e54cec20a621 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54097 - "GET /api/system/report-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64438 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60179 - "GET /api/system/inspection-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60179 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54097 - "GET /api/reports/65e276da-a28d-45cd-95f4-1d4ba10a559b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64438 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64438 - "GET /api/surveys/65e276da-a28d-45cd-95f4-1d4ba10a559b HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54318 - "GET /uploads/evidence/65e276da-a28d-45cd-95f4-1d4ba10a559b/defect_00018_00.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:51666 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51666 - "GET /api/system/inspection-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51666 - "GET /api/system/report-capability HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51666 - "OPTIONS /api/surveys/tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51666 - "POST /api/surveys/tasks HTTP/1.1" 201 Created
+INFO:     127.0.0.1:51666 - "GET /api/surveys/eea6263c-3059-45b5-8c00-e0d0982dd9a9 HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=ka&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:51666 - "GET /api/routes/search?q=ka HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=kat&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:51666 - "GET /api/routes/search?q=kat HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=katr&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:51666 - "GET /api/routes/search?q=katr HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=katra&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:51666 - "GET /api/routes/search?q=katra HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=katraj&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:51666 - "GET /api/routes/search?q=katraj HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=ka&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49238 - "GET /api/routes/search?q=ka HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=kar&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49238 - "GET /api/routes/search?q=kar HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=karv&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49238 - "GET /api/routes/search?q=karv HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=karve&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:59785 - "GET /api/routes/search?q=karve HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=karvena&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49238 - "GET /api/routes/search?q=karvena HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=karven&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:59785 - "GET /api/routes/search?q=karven HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=karvenag&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:59785 - "GET /api/routes/search?q=karvenag HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=karvenaga&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:49238 - "GET /api/routes/search?q=karvenaga HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://nominatim.openstreetmap.org/search?q=karvenagar&format=jsonv2&limit=6&countrycodes=in "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:63277 - "GET /api/routes/search?q=karvenagar HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63277 - "OPTIONS /api/routes/plan HTTP/1.1" 200 OK
+INFO:httpx:HTTP Request: GET https://router.project-osrm.org/route/v1/driving/73.8563196,18.4536792;73.814088,18.4886644?overview=full&geometries=geojson&steps=true "HTTP/1.1 200 OK"
+INFO:     127.0.0.1:63277 - "POST /api/routes/plan HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63277 - "OPTIONS /api/surveys/eea6263c-3059-45b5-8c00-e0d0982dd9a9/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63277 - "PATCH /api/surveys/eea6263c-3059-45b5-8c00-e0d0982dd9a9/route HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62930 - "POST /api/surveys/eea6263c-3059-45b5-8c00-e0d0982dd9a9/capture/upload HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:62930 - "GET /api/surveys/eea6263c-3059-45b5-8c00-e0d0982dd9a9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62930 - "GET /api/surveys/eea6263c-3059-45b5-8c00-e0d0982dd9a9/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53649 - "GET /uploads/surveys/videos/asset_20260622194054_2d6be75e.mp4 HTTP/1.1" 206 Partial Content
+INFO:     ('127.0.0.1', 64149) - "WebSocket /api/surveys/eea6263c-3059-45b5-8c00-e0d0982dd9a9/live-frames" 403
+INFO:     connection rejected (403 Forbidden)
+INFO:     connection closed
+INFO:     127.0.0.1:62930 - "GET /api/surveys/eea6263c-3059-45b5-8c00-e0d0982dd9a9/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62930 - "GET /api/surveys/eea6263c-3059-45b5-8c00-e0d0982dd9a9/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62930 - "GET /api/surveys/eea6263c-3059-45b5-8c00-e0d0982dd9a9/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62930 - "GET /api/surveys/eea6263c-3059-45b5-8c00-e0d0982dd9a9/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62930 - "GET /api/surveys/eea6263c-3059-45b5-8c00-e0d0982dd9a9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57532 - "GET /api/reports/eea6263c-3059-45b5-8c00-e0d0982dd9a9 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62930 - "GET /api/surveys/eea6263c-3059-45b5-8c00-e0d0982dd9a9/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54536 - "GET /uploads/evidence/eea6263c-3059-45b5-8c00-e0d0982dd9a9/defect_00018_00.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54536 - "GET /uploads/annotated_frames/annotated_eea6263c-3059-45b5-8c00-e0d0982dd9a9.mp4 HTTP/1.1" 206 Partial Content
+ERROR:asyncio:Exception in callback _ProactorBasePipeTransport._call_connection_lost(None)
+handle: <Handle _ProactorBasePipeTransport._call_connection_lost(None)>
+Traceback (most recent call last):
+  File "C:\Users\abhay\AppData\Roaming\uv\python\cpython-3.10.18-windows-x86_64-none\lib\asyncio\events.py", line 80, in _run
+    self._context.run(self._callback, *self._args)
+  File "C:\Users\abhay\AppData\Roaming\uv\python\cpython-3.10.18-windows-x86_64-none\lib\asyncio\proactor_events.py", line 165, in _call_connection_lost
+    self._sock.shutdown(socket.SHUT_RDWR)
+ConnectionResetError: [WinError 10054] An existing connection was forcibly closed by the remote host
+INFO:     127.0.0.1:57614 - "GET /uploads/annotated_frames/annotated_eea6263c-3059-45b5-8c00-e0d0982dd9a9.mp4 HTTP/1.1" 206 Partial Content
+INFO:     127.0.0.1:63178 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63180 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62359 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62364 - "GET /api/surveys/test-id/live-frames HTTP/1.1" 404 Not Found

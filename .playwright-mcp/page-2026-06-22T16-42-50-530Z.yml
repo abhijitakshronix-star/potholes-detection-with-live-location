@@ -1,0 +1,329 @@
+- generic [ref=e4]:
+  - complementary [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - generic [ref=e12]:
+        - paragraph [ref=e13]: RoadWatch AI
+        - paragraph [ref=e14]: Road survey operations
+    - navigation [ref=e15]:
+      - link "Survey Tasks" [ref=e16] [cursor=pointer]:
+        - /url: /
+        - img [ref=e17]
+        - text: Survey Tasks
+      - link "Reports" [ref=e20] [cursor=pointer]:
+        - /url: /reports
+        - img [ref=e21]
+        - text: Reports
+      - link "System Setup" [ref=e24] [cursor=pointer]:
+        - /url: /system
+        - img [ref=e25]
+        - text: System Setup
+    - generic [ref=e29]:
+      - img [ref=e30]
+      - generic [ref=e33]:
+        - paragraph [ref=e34]: Hardware bridge
+        - paragraph [ref=e35]: Simulation mode active
+    - generic [ref=e36]:
+      - img [ref=e37]
+      - generic [ref=e40]:
+        - paragraph [ref=e41]: Government POC
+        - paragraph [ref=e42]: Engineer verification required
+  - generic [ref=e43]:
+    - banner [ref=e44]:
+      - generic [ref=e45]:
+        - generic [ref=e47]:
+          - paragraph [ref=e48]: Municipal engineering
+          - paragraph [ref=e49]: Road Survey Console
+        - link "New Survey" [ref=e50] [cursor=pointer]:
+          - /url: /surveys/new
+          - img [ref=e51]
+          - text: New Survey
+    - main [ref=e52]:
+      - generic [ref=e53]:
+        - generic [ref=e55]:
+          - heading "Map View" [level=1] [ref=e56]
+          - paragraph [ref=e57]: Search directions, plan inspection corridors, and inspect AI road defects from one geospatial workspace.
+        - generic [ref=e58]:
+          - complementary [ref=e59]:
+            - generic [ref=e60]:
+              - generic [ref=e61]:
+                - img [ref=e62]
+                - generic [ref=e66]:
+                  - paragraph [ref=e67]: Directions
+                  - heading "Plan route" [level=2] [ref=e68]
+              - generic [ref=e69]:
+                - generic [ref=e70]:
+                  - generic [ref=e71]:
+                    - generic [ref=e72]: Start
+                    - generic [ref=e73]:
+                      - img [ref=e74]
+                      - textbox "Start" [ref=e77]:
+                        - /placeholder: Search start road or landmark
+                        - text: FC Road, Pune, Maharashtra
+                  - generic [ref=e374]: Selected from local catalog
+                - button "Swap" [ref=e79] [cursor=pointer]:
+                  - img [ref=e80]
+                  - text: Swap
+                - generic [ref=e83]:
+                  - generic [ref=e84]:
+                    - generic [ref=e85]: Destination
+                    - generic [ref=e86]:
+                      - img [ref=e87]
+                      - textbox "Destination" [ref=e90]:
+                        - /placeholder: Search destination road
+                        - text: Swargate, Pune, Maharashtra
+                  - generic [ref=e423]: Selected from local catalog
+                - generic [ref=e91]:
+                  - button "Directions" [ref=e92] [cursor=pointer]:
+                    - img [ref=e445]
+                    - text: Directions
+                  - button "Clear" [ref=e95] [cursor=pointer]:
+                    - img [ref=e96]
+                    - text: Clear
+              - generic [ref=e99]:
+                - generic [ref=e447]:
+                  - generic [ref=e448]:
+                    - paragraph [ref=e449]: Distance
+                    - paragraph [ref=e450]: 4.8 km
+                  - generic [ref=e451]:
+                    - paragraph [ref=e452]: Drive time
+                    - paragraph [ref=e453]: 6 min
+                - generic [ref=e454]:
+                  - paragraph [ref=e455]: Routing source
+                  - paragraph [ref=e456]: OSRM live road routing
+                - generic [ref=e457]:
+                  - paragraph [ref=e458]: Roads on route
+                  - generic [ref=e459]:
+                    - generic [ref=e460]: Gopal Krushna Gokhale Path
+                    - generic [ref=e461]: Madhavrao Shirole Path
+                    - generic [ref=e462]: Jangli Maharaj Path
+                    - generic [ref=e463]: Sambhaji Bridge
+                    - generic [ref=e464]: Lokmanya Tilak Marg
+              - link "Open in Google Maps" [ref=e424] [cursor=pointer]:
+                - /url: https://www.google.com/maps/dir/?api=1&origin=18.5223%2C73.8414&destination=18.5018%2C73.8636&travelmode=driving
+                - img [ref=e425]
+                - text: Open in Google Maps
+            - generic [ref=e100]:
+              - generic [ref=e101]:
+                - img [ref=e102]
+                - heading "Filters" [level=2] [ref=e104]
+              - generic [ref=e105]:
+                - generic [ref=e106]:
+                  - generic [ref=e107]: Survey
+                  - combobox "Survey" [ref=e108]:
+                    - option "Downloaded Road Video Demo" [selected]
+                    - option "Downloaded Road Video Demo"
+                    - option "Downloaded Road Video Demo"
+                    - option "Downloaded Road Video Demo"
+                    - option "QA Real Use Case Retest 2026-06-20"
+                    - option "QA Real Use Case 2026-06-20"
+                    - option "QA Real Use Case Upload"
+                    - option "Riverside Connector Inspection"
+                    - option "Pune Central Ward Sweep"
+                - generic [ref=e109]:
+                  - generic [ref=e110]: Defect type
+                  - combobox "Defect type" [ref=e111]:
+                    - option "All defect types" [selected]
+                    - option "Pothole"
+                    - option "Transverse Crack"
+                    - option "Alligator Crack"
+                    - option "Faded Marking"
+                    - option "Damaged Manhole"
+                    - option "Failed Patch"
+                - generic [ref=e112]:
+                  - generic [ref=e113]: Severity
+                  - generic [ref=e114]:
+                    - generic [ref=e115]:
+                      - checkbox "high" [checked] [ref=e116]
+                      - generic [ref=e118]: high
+                    - generic [ref=e119]:
+                      - checkbox "medium" [checked] [ref=e120]
+                      - generic [ref=e122]: medium
+                    - generic [ref=e123]:
+                      - checkbox "low" [checked] [ref=e124]
+                      - generic [ref=e126]: low
+                - generic [ref=e127]:
+                  - generic [ref=e128]: Status
+                  - combobox "Status" [ref=e129]:
+                    - option "All statuses" [selected]
+                    - option "New"
+                    - option "Verified"
+                    - option "Assigned"
+                    - option "In Progress"
+                    - option "Repaired"
+                    - option "Closed"
+                - generic [ref=e130]:
+                  - generic [ref=e131]: Ward
+                  - combobox "Ward" [ref=e132]:
+                    - option "All wards" [selected]
+                - button "Clear Filters" [ref=e133] [cursor=pointer]
+          - generic [ref=e134]:
+            - generic [ref=e135]:
+              - generic [ref=e136]:
+                - generic [ref=e137]:
+                  - paragraph [ref=e138]: Operational Map
+                  - heading "Directions route active" [level=2] [ref=e465]
+                - generic [ref=e164]: FC Road, Pune to Swargate, Pune
+              - generic [ref=e142]:
+                - generic:
+                  - generic:
+                    - img
+                  - generic:
+                    - button [ref=e166] [cursor=pointer]
+                    - button [ref=e168] [cursor=pointer]
+                    - button [ref=e170] [cursor=pointer]
+                    - button [ref=e172] [cursor=pointer]
+                    - button [ref=e174] [cursor=pointer]
+                    - button [ref=e176] [cursor=pointer]
+                    - button [ref=e178] [cursor=pointer]
+                    - button [ref=e180] [cursor=pointer]
+                    - button [ref=e182] [cursor=pointer]
+                    - button [ref=e184] [cursor=pointer]
+                    - button [ref=e186] [cursor=pointer]
+                    - button [ref=e188] [cursor=pointer]
+                    - button [ref=e190] [cursor=pointer]
+                    - button "A" [ref=e388] [cursor=pointer]:
+                      - generic [ref=e479]: A
+                    - button "B" [ref=e443] [cursor=pointer]:
+                      - generic [ref=e480]: B
+                  - generic:
+                    - tooltip "transverse_crack low severity - 78%":
+                      - generic:
+                        - paragraph: transverse_crack
+                        - paragraph: low severity - 78%
+                - generic [ref=e143]:
+                  - button "Zoom in" [ref=e144] [cursor=pointer]: +
+                  - button "Zoom out" [ref=e145] [cursor=pointer]: −
+            - generic [ref=e146]:
+              - generic [ref=e147]:
+                - generic [ref=e148]:
+                  - paragraph [ref=e149]: Detected Along Route
+                  - heading "Showing 13 defects" [level=2] [ref=e192]
+                - paragraph [ref=e151]: Sorted by captured time
+              - generic [ref=e152]:
+                - button "pothole Pothole Jun 21, 2026, 3:00 PM medium" [ref=e193] [cursor=pointer]:
+                  - img "pothole" [ref=e194]
+                  - generic [ref=e195]:
+                    - paragraph [ref=e196]: Pothole
+                    - paragraph [ref=e197]: Jun 21, 2026, 3:00 PM
+                  - generic [ref=e199]: medium
+                - button "transverse_crack Transverse Crack Jun 21, 2026, 3:00 PM low" [ref=e201] [cursor=pointer]:
+                  - img "transverse_crack" [ref=e202]
+                  - generic [ref=e203]:
+                    - paragraph [ref=e204]: Transverse Crack
+                    - paragraph [ref=e205]: Jun 21, 2026, 3:00 PM
+                  - generic [ref=e207]: low
+                - button "alligator_crack Alligator Crack Jun 21, 2026, 3:00 PM low" [ref=e209] [cursor=pointer]:
+                  - img "alligator_crack" [ref=e210]
+                  - generic [ref=e211]:
+                    - paragraph [ref=e212]: Alligator Crack
+                    - paragraph [ref=e213]: Jun 21, 2026, 3:00 PM
+                  - generic [ref=e215]: low
+                - button "alligator_crack Alligator Crack Jun 21, 2026, 3:00 PM low" [ref=e217] [cursor=pointer]:
+                  - img "alligator_crack" [ref=e218]
+                  - generic [ref=e219]:
+                    - paragraph [ref=e220]: Alligator Crack
+                    - paragraph [ref=e221]: Jun 21, 2026, 3:00 PM
+                  - generic [ref=e223]: low
+                - button "faded_marking Faded Marking Jun 21, 2026, 3:00 PM low" [ref=e225] [cursor=pointer]:
+                  - img "faded_marking" [ref=e226]
+                  - generic [ref=e227]:
+                    - paragraph [ref=e228]: Faded Marking
+                    - paragraph [ref=e229]: Jun 21, 2026, 3:00 PM
+                  - generic [ref=e231]: low
+                - button "pothole Pothole Jun 21, 2026, 3:00 PM low" [ref=e233] [cursor=pointer]:
+                  - img "pothole" [ref=e234]
+                  - generic [ref=e235]:
+                    - paragraph [ref=e236]: Pothole
+                    - paragraph [ref=e237]: Jun 21, 2026, 3:00 PM
+                  - generic [ref=e239]: low
+                - button "transverse_crack Transverse Crack Jun 21, 2026, 3:00 PM low" [ref=e241] [cursor=pointer]:
+                  - img "transverse_crack" [ref=e242]
+                  - generic [ref=e243]:
+                    - paragraph [ref=e244]: Transverse Crack
+                    - paragraph [ref=e245]: Jun 21, 2026, 3:00 PM
+                  - generic [ref=e247]: low
+                - button "alligator_crack Alligator Crack Jun 21, 2026, 3:00 PM low" [ref=e249] [cursor=pointer]:
+                  - img "alligator_crack" [ref=e250]
+                  - generic [ref=e251]:
+                    - paragraph [ref=e252]: Alligator Crack
+                    - paragraph [ref=e253]: Jun 21, 2026, 3:00 PM
+                  - generic [ref=e255]: low
+                - button "damaged_manhole Damaged Manhole Jun 21, 2026, 3:00 PM low" [ref=e257] [cursor=pointer]:
+                  - img "damaged_manhole" [ref=e258]
+                  - generic [ref=e259]:
+                    - paragraph [ref=e260]: Damaged Manhole
+                    - paragraph [ref=e261]: Jun 21, 2026, 3:00 PM
+                  - generic [ref=e263]: low
+                - button "failed_patch Failed Patch Jun 21, 2026, 3:00 PM low" [ref=e265] [cursor=pointer]:
+                  - img "failed_patch" [ref=e266]
+                  - generic [ref=e267]:
+                    - paragraph [ref=e268]: Failed Patch
+                    - paragraph [ref=e269]: Jun 21, 2026, 3:00 PM
+                  - generic [ref=e271]: low
+          - generic [ref=e159]:
+            - generic [ref=e160]:
+              - generic [ref=e273]:
+                - paragraph [ref=e274]: Defect Details
+                - heading "Pothole" [level=3] [ref=e275]
+              - generic [ref=e277]: RW-5057A0AA
+            - generic [ref=e278]:
+              - img "pothole" [ref=e279]
+              - generic [ref=e280]:
+                - generic [ref=e281]:
+                  - paragraph [ref=e282]: Confidence
+                  - paragraph [ref=e283]: 64%
+                - generic [ref=e284]:
+                  - paragraph [ref=e285]: Severity
+                  - generic [ref=e286]: medium
+                - generic [ref=e288]:
+                  - paragraph [ref=e289]: Status
+                  - generic [ref=e290]: New
+              - generic [ref=e292]:
+                - generic [ref=e293]:
+                  - paragraph [ref=e294]: GPS Coordinates
+                  - paragraph [ref=e295]: 18.523650, 73.856880
+                  - paragraph [ref=e296]: Captured Jun 21, 2026, 3:00 PM
+                - button [ref=e297] [cursor=pointer]:
+                  - img [ref=e298]
+              - generic [ref=e301]:
+                - paragraph [ref=e302]: Repair Workflow
+                - generic [ref=e303]:
+                  - generic [ref=e304]:
+                    - generic [ref=e305]: "1"
+                    - generic [ref=e306]:
+                      - paragraph [ref=e307]: New
+                      - paragraph [ref=e308]: Current state
+                  - generic [ref=e309]:
+                    - generic [ref=e310]: "2"
+                    - generic [ref=e311]:
+                      - paragraph [ref=e312]: Verified
+                      - paragraph [ref=e313]: Pending
+                  - generic [ref=e314]:
+                    - generic [ref=e315]: "3"
+                    - generic [ref=e316]:
+                      - paragraph [ref=e317]: Assigned
+                      - paragraph [ref=e318]: Pending
+                  - generic [ref=e319]:
+                    - generic [ref=e320]: "4"
+                    - generic [ref=e321]:
+                      - paragraph [ref=e322]: In Progress
+                      - paragraph [ref=e323]: Pending
+                  - generic [ref=e324]:
+                    - generic [ref=e325]: "5"
+                    - generic [ref=e326]:
+                      - paragraph [ref=e327]: Repaired
+                      - paragraph [ref=e328]: Pending
+                  - generic [ref=e329]:
+                    - generic [ref=e330]: "6"
+                    - generic [ref=e331]:
+                      - paragraph [ref=e332]: Closed
+                      - paragraph [ref=e333]: Pending
+            - generic [ref=e335]:
+              - link "View Frame" [ref=e336] [cursor=pointer]:
+                - /url: http://localhost:8000/uploads/evidence/7fc0acf8-674b-4d73-a94d-58f29cd72566/defect_00013_00.jpg
+                - img [ref=e337]
+                - text: View Frame
+              - button "Create Task" [ref=e341] [cursor=pointer]:
+                - img [ref=e342]
+                - text: Create Task

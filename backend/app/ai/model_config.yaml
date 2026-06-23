@@ -1,0 +1,28 @@
+supported_classes:
+  - pothole
+  - longitudinal_crack
+  - transverse_crack
+  - alligator_crack
+  - failed_patch
+  - damaged_manhole
+  - waterlogging
+  - faded_marking
+detection_threshold: 0.10
+per_class_thresholds:
+  pothole: 0.10
+class_aliases:
+  D00: longitudinal_crack
+  D10: transverse_crack
+  D20: alligator_crack
+  D40: pothole
+model_image_size: 640
+model_iou_threshold: 0.45
+model_max_detections: 50
+model_device: auto
+road_region_filter_enabled: false
+road_region_polygon:
+  - [0.0, 0.38]
+  - [1.0, 0.38]
+  - [1.0, 1.0]
+  - [0.0, 1.0]
+

@@ -1,0 +1,174 @@
+[     954ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:21608
+[ 3173213ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:3000/@vite/client:963
+[ 3174775ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:21608
+[ 3176899ms] [LOG] [vite] server connection lost. Polling for restart... @ http://127.0.0.1:3000/@vite/client:963
+[ 3176903ms] [ERROR] WebSocket connection to 'ws://127.0.0.1:3000/' failed: Error in connection establishment: net::ERR_NETWORK_IO_SUSPENDED @ http://127.0.0.1:3000/@vite/client:1034
+[ 4642322ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:21608
+[ 6317455ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ http://localhost:8000/api/surveys/7fc0acf8-674b-4d73-a94d-58f29cd72566:0
+[ 6317456ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ http://localhost:8000/api/system/inspection-capability:0
+[ 6317456ms] [ERROR] Failed to load resource: net::ERR_NETWORK_CHANGED @ http://localhost:8000/api/surveys/7fc0acf8-674b-4d73-a94d-58f29cd72566/defects:0
+[ 7530925ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:21608
+[ 7572339ms] TypeError: Cannot read properties of undefined (reading 'length')
+    at InspectionCapabilityCard (http://127.0.0.1:3000/src/components/InspectionCapabilityCard.tsx?t=1782061598481:27:66)
+    at renderWithHooks (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:11596:26)
+    at updateFunctionComponent (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:14630:28)
+    at beginWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:15972:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3680:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3705:24)
+    at invokeGuardedCallback (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3739:39)
+    at beginWork$1 (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19818:15)
+    at performUnitOfWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19251:20)
+    at workLoopSync (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19190:13)
+[ 7572354ms] TypeError: Cannot read properties of undefined (reading 'length')
+    at InspectionCapabilityCard (http://127.0.0.1:3000/src/components/InspectionCapabilityCard.tsx?t=1782061598481:27:66)
+    at renderWithHooks (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:11596:26)
+    at updateFunctionComponent (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:14630:28)
+    at beginWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:15972:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3680:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3705:24)
+    at invokeGuardedCallback (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3739:39)
+    at beginWork$1 (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19818:15)
+    at performUnitOfWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19251:20)
+    at workLoopSync (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19190:13)
+[ 7572368ms] [ERROR] The above error occurred in the <InspectionCapabilityCard> component:
+
+    at InspectionCapabilityCard (http://127.0.0.1:3000/src/components/InspectionCapabilityCard.tsx?t=1782061598481:22:3)
+    at div
+    at SurveyReviewPage (http://127.0.0.1:3000/src/pages/SurveyReview.tsx?t=1782053892525:67:29)
+    at RenderedRoute (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:4122:5)
+    at Outlet (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:4528:26)
+    at main
+    at div
+    at div
+    at div
+    at AppShell (http://127.0.0.1:3000/src/app/AppShell.tsx?t=1782035495755:25:20)
+    at RenderedRoute (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:4122:5)
+    at Routes (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:4592:5)
+    at App
+    at Router (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:4535:15)
+    at BrowserRouter (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:5273:5)
+    at QueryClientProvider (http://127.0.0.1:3000/node_modules/.vite/deps/@tanstack_react-query.js?v=e310f349:3235:3)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:14079
+[ 7572371ms] TypeError: Cannot read properties of undefined (reading 'length')
+    at InspectionCapabilityCard (http://127.0.0.1:3000/src/components/InspectionCapabilityCard.tsx?t=1782061598481:27:66)
+    at renderWithHooks (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:11596:26)
+    at updateFunctionComponent (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:14630:28)
+    at beginWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:15972:22)
+    at beginWork$1 (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19806:22)
+    at performUnitOfWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19251:20)
+    at workLoopSync (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19190:13)
+    at renderRootSync (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19169:15)
+    at recoverFromConcurrentError (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:18786:28)
+    at performSyncWorkOnRoot (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:18932:28)
+[ 7616152ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:21608
+[ 7616709ms] TypeError: Cannot read properties of undefined (reading 'length')
+    at InspectionCapabilityCard (http://127.0.0.1:3000/src/components/InspectionCapabilityCard.tsx?t=1782061598481:27:66)
+    at renderWithHooks (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:11596:26)
+    at mountIndeterminateComponent (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:14974:21)
+    at beginWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:15962:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3680:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3705:24)
+    at invokeGuardedCallback (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3739:39)
+    at beginWork$1 (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19818:15)
+    at performUnitOfWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19251:20)
+    at workLoopSync (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19190:13)
+[ 7616741ms] TypeError: Cannot read properties of undefined (reading 'length')
+    at InspectionCapabilityCard (http://127.0.0.1:3000/src/components/InspectionCapabilityCard.tsx?t=1782061598481:27:66)
+    at renderWithHooks (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:11596:26)
+    at mountIndeterminateComponent (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:14974:21)
+    at beginWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:15962:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3680:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3705:24)
+    at invokeGuardedCallback (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3739:39)
+    at beginWork$1 (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19818:15)
+    at performUnitOfWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19251:20)
+    at workLoopSync (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19190:13)
+[ 7616759ms] [ERROR] The above error occurred in the <InspectionCapabilityCard> component:
+
+    at InspectionCapabilityCard (http://127.0.0.1:3000/src/components/InspectionCapabilityCard.tsx?t=1782061598481:22:3)
+    at div
+    at SurveyReviewPage (http://127.0.0.1:3000/src/pages/SurveyReview.tsx?t=1782061598481:67:29)
+    at RenderedRoute (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:4122:5)
+    at Outlet (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:4528:26)
+    at main
+    at div
+    at div
+    at div
+    at AppShell (http://127.0.0.1:3000/src/app/AppShell.tsx?t=1782035495755:25:20)
+    at RenderedRoute (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:4122:5)
+    at Routes (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:4592:5)
+    at App
+    at Router (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:4535:15)
+    at BrowserRouter (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:5273:5)
+    at QueryClientProvider (http://127.0.0.1:3000/node_modules/.vite/deps/@tanstack_react-query.js?v=e310f349:3235:3)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:14079
+[ 7616760ms] TypeError: Cannot read properties of undefined (reading 'length')
+    at InspectionCapabilityCard (http://127.0.0.1:3000/src/components/InspectionCapabilityCard.tsx?t=1782061598481:27:66)
+    at renderWithHooks (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:11596:26)
+    at mountIndeterminateComponent (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:14974:21)
+    at beginWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:15962:22)
+    at beginWork$1 (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19806:22)
+    at performUnitOfWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19251:20)
+    at workLoopSync (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19190:13)
+    at renderRootSync (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19169:15)
+    at recoverFromConcurrentError (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:18786:28)
+    at performConcurrentWorkOnRoot (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:18734:30)
+[ 7654223ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:21608
+[ 7654439ms] TypeError: Cannot read properties of undefined (reading 'length')
+    at InspectionCapabilityCard (http://127.0.0.1:3000/src/components/InspectionCapabilityCard.tsx?t=1782061598481:27:66)
+    at renderWithHooks (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:11596:26)
+    at mountIndeterminateComponent (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:14974:21)
+    at beginWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:15962:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3680:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3705:24)
+    at invokeGuardedCallback (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3739:39)
+    at beginWork$1 (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19818:15)
+    at performUnitOfWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19251:20)
+    at workLoopSync (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19190:13)
+[ 7654453ms] TypeError: Cannot read properties of undefined (reading 'length')
+    at InspectionCapabilityCard (http://127.0.0.1:3000/src/components/InspectionCapabilityCard.tsx?t=1782061598481:27:66)
+    at renderWithHooks (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:11596:26)
+    at mountIndeterminateComponent (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:14974:21)
+    at beginWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:15962:22)
+    at HTMLUnknownElement.callCallback2 (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3680:22)
+    at Object.invokeGuardedCallbackDev (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3705:24)
+    at invokeGuardedCallback (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:3739:39)
+    at beginWork$1 (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19818:15)
+    at performUnitOfWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19251:20)
+    at workLoopSync (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19190:13)
+[ 7654459ms] [ERROR] The above error occurred in the <InspectionCapabilityCard> component:
+
+    at InspectionCapabilityCard (http://127.0.0.1:3000/src/components/InspectionCapabilityCard.tsx?t=1782061598481:22:3)
+    at div
+    at SurveyReviewPage (http://127.0.0.1:3000/src/pages/SurveyReview.tsx?t=1782061598481:67:29)
+    at RenderedRoute (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:4122:5)
+    at Outlet (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:4528:26)
+    at main
+    at div
+    at div
+    at div
+    at AppShell (http://127.0.0.1:3000/src/app/AppShell.tsx?t=1782035495755:25:20)
+    at RenderedRoute (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:4122:5)
+    at Routes (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:4592:5)
+    at App
+    at Router (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:4535:15)
+    at BrowserRouter (http://127.0.0.1:3000/node_modules/.vite/deps/react-router-dom.js?v=e310f349:5273:5)
+    at QueryClientProvider (http://127.0.0.1:3000/node_modules/.vite/deps/@tanstack_react-query.js?v=e310f349:3235:3)
+
+Consider adding an error boundary to your tree to customize error handling behavior.
+Visit https://reactjs.org/link/error-boundaries to learn more about error boundaries. @ http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:14079
+[ 7654460ms] TypeError: Cannot read properties of undefined (reading 'length')
+    at InspectionCapabilityCard (http://127.0.0.1:3000/src/components/InspectionCapabilityCard.tsx?t=1782061598481:27:66)
+    at renderWithHooks (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:11596:26)
+    at mountIndeterminateComponent (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:14974:21)
+    at beginWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:15962:22)
+    at beginWork$1 (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19806:22)
+    at performUnitOfWork (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19251:20)
+    at workLoopSync (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19190:13)
+    at renderRootSync (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:19169:15)
+    at recoverFromConcurrentError (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:18786:28)
+    at performConcurrentWorkOnRoot (http://127.0.0.1:3000/node_modules/.vite/deps/chunk-PNGJSGSD.js?v=e310f349:18734:30)

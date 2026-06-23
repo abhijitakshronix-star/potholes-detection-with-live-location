@@ -1,0 +1,157 @@
+INFO:     127.0.0.1:50708 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61858 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53816 - "GET /api/dashboard/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55309 - "GET /api/map/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61463 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60682 - "GET /api/map/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61463 - "GET /api/map/defects?survey_id=5b71e98b-e7a4-4fdb-84d5-32e07add62b4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58949 - "GET /api/defects?survey_id=5b71e98b-e7a4-4fdb-84d5-32e07add62b4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61491 - "GET /api/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61491 - "GET /api/defects/9c6a237b-12e8-4178-8d86-c4859c84a6d4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51418 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_023.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60837 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_022.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60986 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_025.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56594 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_024.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64765 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_020.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53833 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_021.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64765 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_019.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56594 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_018.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53833 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_017.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51418 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_016.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51977 - "OPTIONS /api/repair-tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54323 - "POST /api/repair-tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54323 - "GET /api/defects/9c6a237b-12e8-4178-8d86-c4859c84a6d4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51977 - "GET /api/defects?survey_id=5b71e98b-e7a4-4fdb-84d5-32e07add62b4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56117 - "GET /api/repair-tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63424 - "GET /api/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53848 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58788 - "GET /api/map/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52614 - "GET /api/dashboard/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52345 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52345 - "GET /api/map/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52345 - "GET /api/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52345 - "GET /api/map/defects?survey_id=5b71e98b-e7a4-4fdb-84d5-32e07add62b4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52345 - "GET /api/defects?survey_id=5b71e98b-e7a4-4fdb-84d5-32e07add62b4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52345 - "GET /api/defects/9c6a237b-12e8-4178-8d86-c4859c84a6d4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64505 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_025.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53331 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_024.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60770 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_023.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:52872 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_022.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64570 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_021.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54780 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_020.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:64570 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_019.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54780 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_018.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60770 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_016.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:52872 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_017.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54689 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57396 - "GET /api/map/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64197 - "GET /api/dashboard/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64167 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61087 - "GET /api/dashboard/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54885 - "GET /api/map/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64581 - "POST /api/surveys/upload HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:64581 - "GET /api/surveys/4d5989ef-21a5-4eea-8b22-aa7964f8168c/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64581 - "GET /api/surveys/4d5989ef-21a5-4eea-8b22-aa7964f8168c/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64748 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64748 - "GET /api/map/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64748 - "GET /api/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64748 - "GET /api/map/defects?survey_id=5b71e98b-e7a4-4fdb-84d5-32e07add62b4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64748 - "GET /api/defects?survey_id=5b71e98b-e7a4-4fdb-84d5-32e07add62b4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64748 - "GET /api/defects/9c6a237b-12e8-4178-8d86-c4859c84a6d4 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51674 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_025.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:62749 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_024.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63790 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_023.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:56605 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_022.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53948 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_021.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49255 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_020.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63790 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_019.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:53948 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_018.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:49255 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_016.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63790 - "GET /uploads/demo/5b71e98b-e7a4-4fdb-84d5-32e07add62b4_017.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:54022 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59397 - "GET /api/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49679 - "GET /api/map/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49679 - "GET /api/map/defects?survey_id=4d5989ef-21a5-4eea-8b22-aa7964f8168c HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59397 - "GET /api/defects?survey_id=4d5989ef-21a5-4eea-8b22-aa7964f8168c HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54022 - "GET /api/defects/02693a9b-19ec-45b0-a8c2-9a7d17ea5b76 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54022 - "GET /api/defects/02693a9b-19ec-45b0-a8c2-9a7d17ea5b76 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60693 - "GET /uploads/evidence/4d5989ef-21a5-4eea-8b22-aa7964f8168c/defect_00000_00.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51155 - "GET /health HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50990 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64224 - "GET /api/dashboard/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50803 - "GET /api/map/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62318 - "POST /api/surveys/upload HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:62318 - "GET /api/surveys/d8acebac-f45e-4878-a834-556f4ec55631/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62318 - "GET /api/surveys/d8acebac-f45e-4878-a834-556f4ec55631/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57458 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58123 - "GET /api/defects?survey_id=4d5989ef-21a5-4eea-8b22-aa7964f8168c HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57458 - "GET /api/map/defects?survey_id=4d5989ef-21a5-4eea-8b22-aa7964f8168c HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55969 - "GET /api/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52518 - "GET /api/map/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52518 - "GET /api/defects/02693a9b-19ec-45b0-a8c2-9a7d17ea5b76 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54122 - "GET /uploads/evidence/4d5989ef-21a5-4eea-8b22-aa7964f8168c/defect_00000_00.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60079 - "GET /api/map/defects?survey_id=4d5989ef-21a5-4eea-8b22-aa7964f8168c HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59940 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55171 - "GET /api/defects?survey_id=4d5989ef-21a5-4eea-8b22-aa7964f8168c HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60079 - "GET /api/defects/02693a9b-19ec-45b0-a8c2-9a7d17ea5b76 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56098 - "POST /api/surveys/upload HTTP/1.1" 202 Accepted
+INFO:     127.0.0.1:56098 - "GET /api/surveys/d017030e-f3a7-4f80-b1cb-7ec077aad590/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56098 - "GET /api/surveys/d017030e-f3a7-4f80-b1cb-7ec077aad590/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65169 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65169 - "GET /api/map/defects?survey_id=d017030e-f3a7-4f80-b1cb-7ec077aad590 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65169 - "GET /api/defects?survey_id=d017030e-f3a7-4f80-b1cb-7ec077aad590 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65169 - "GET /api/defects/3698aa98-6e36-4514-8547-5693429da986 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54634 - "GET /uploads/evidence/d017030e-f3a7-4f80-b1cb-7ec077aad590/defect_00000_00.jpg HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56477 - "OPTIONS /api/repair-tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52709 - "POST /api/repair-tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56477 - "GET /api/defects?survey_id=d017030e-f3a7-4f80-b1cb-7ec077aad590 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52709 - "GET /api/defects/3698aa98-6e36-4514-8547-5693429da986 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64295 - "GET /api/repair-tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50764 - "GET /api/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52630 - "OPTIONS /api/repair-tasks/988bfebd-35c5-4d67-a831-b6d30587716f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52630 - "PATCH /api/repair-tasks/988bfebd-35c5-4d67-a831-b6d30587716f HTTP/1.1" 422 Unprocessable Content
+INFO:     127.0.0.1:57003 - "GET /api/repair-tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52976 - "GET /api/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59853 - "GET /api/repair-tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65234 - "GET /api/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64059 - "GET /api/repair-tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64059 - "GET /api/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60690 - "PATCH /api/repair-tasks/988bfebd-35c5-4d67-a831-b6d30587716f HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60690 - "GET /api/repair-tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60690 - "GET /api/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54821 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54821 - "GET /api/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54821 - "GET /api/defects?survey_id=d017030e-f3a7-4f80-b1cb-7ec077aad590 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54821 - "GET /api/defects/3698aa98-6e36-4514-8547-5693429da986 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55338 - "GET /uploads/evidence/d017030e-f3a7-4f80-b1cb-7ec077aad590/defect_00000_00.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:60668 - "OPTIONS /api/defects/3698aa98-6e36-4514-8547-5693429da986/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60668 - "PATCH /api/defects/3698aa98-6e36-4514-8547-5693429da986/status HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55807 - "GET /api/defects/3698aa98-6e36-4514-8547-5693429da986 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60668 - "GET /api/defects?survey_id=d017030e-f3a7-4f80-b1cb-7ec077aad590 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62289 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62289 - "GET /api/reports/d017030e-f3a7-4f80-b1cb-7ec077aad590 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52044 - "OPTIONS /api/reports/d017030e-f3a7-4f80-b1cb-7ec077aad590/generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63961 - "POST /api/reports/d017030e-f3a7-4f80-b1cb-7ec077aad590/generate HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63961 - "GET /api/reports/d017030e-f3a7-4f80-b1cb-7ec077aad590 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:57586 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61250 - "GET /api/map/defects?survey_id=d017030e-f3a7-4f80-b1cb-7ec077aad590 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51522 - "GET /api/defects?survey_id=d017030e-f3a7-4f80-b1cb-7ec077aad590 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51522 - "GET /api/defects/3698aa98-6e36-4514-8547-5693429da986 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65209 - "GET /uploads/evidence/d017030e-f3a7-4f80-b1cb-7ec077aad590/defect_00000_00.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:63170 - "GET /api/repair-tasks HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63170 - "GET /api/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60660 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60660 - "GET /api/reports/d017030e-f3a7-4f80-b1cb-7ec077aad590 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51360 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59242 - "GET /api/map/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64477 - "GET /api/dashboard/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61561 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60613 - "GET /api/map/defects?survey_id=d017030e-f3a7-4f80-b1cb-7ec077aad590 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62286 - "GET /api/defects?survey_id=d017030e-f3a7-4f80-b1cb-7ec077aad590 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58469 - "GET /api/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51704 - "GET /api/map/defects HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51704 - "GET /api/defects/3698aa98-6e36-4514-8547-5693429da986 HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56063 - "GET /uploads/evidence/d017030e-f3a7-4f80-b1cb-7ec077aad590/defect_00000_00.jpg HTTP/1.1" 304 Not Modified
+INFO:     127.0.0.1:52590 - "GET /api/dashboard/summary HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52590 - "GET /api/surveys HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52590 - "GET /api/map/defects HTTP/1.1" 200 OK

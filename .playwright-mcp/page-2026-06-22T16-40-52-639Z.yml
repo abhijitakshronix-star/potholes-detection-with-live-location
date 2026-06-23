@@ -1,0 +1,138 @@
+- generic [ref=e4]:
+  - complementary [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - generic [ref=e12]:
+        - paragraph [ref=e13]: RoadWatch AI
+        - paragraph [ref=e14]: Road survey operations
+    - navigation [ref=e15]:
+      - link "Survey Tasks" [ref=e16] [cursor=pointer]:
+        - /url: /
+        - img [ref=e17]
+        - text: Survey Tasks
+      - link "Reports" [ref=e20] [cursor=pointer]:
+        - /url: /reports
+        - img [ref=e21]
+        - text: Reports
+      - link "System Setup" [ref=e24] [cursor=pointer]:
+        - /url: /system
+        - img [ref=e25]
+        - text: System Setup
+    - generic [ref=e29]:
+      - img [ref=e30]
+      - generic [ref=e33]:
+        - paragraph [ref=e34]: Hardware bridge
+        - paragraph [ref=e35]: Simulation mode active
+    - generic [ref=e36]:
+      - img [ref=e37]
+      - generic [ref=e40]:
+        - paragraph [ref=e41]: Government POC
+        - paragraph [ref=e42]: Engineer verification required
+  - generic [ref=e43]:
+    - banner [ref=e44]:
+      - generic [ref=e45]:
+        - generic [ref=e47]:
+          - paragraph [ref=e48]: Municipal engineering
+          - paragraph [ref=e49]: Road Survey Console
+        - link "New Survey" [ref=e50] [cursor=pointer]:
+          - /url: /surveys/new
+          - img [ref=e51]
+          - text: New Survey
+    - main [ref=e52]:
+      - generic [ref=e53]:
+        - generic [ref=e55]:
+          - heading "Map View" [level=1] [ref=e56]
+          - paragraph [ref=e57]: Search directions, plan inspection corridors, and inspect AI road defects from one geospatial workspace.
+        - generic [ref=e58]:
+          - complementary [ref=e59]:
+            - generic [ref=e60]:
+              - generic [ref=e61]:
+                - img [ref=e62]
+                - generic [ref=e66]:
+                  - paragraph [ref=e67]: Directions
+                  - heading "Plan route" [level=2] [ref=e68]
+              - generic [ref=e69]:
+                - generic [ref=e71]:
+                  - generic [ref=e72]: Start
+                  - generic [ref=e73]:
+                    - img [ref=e74]
+                    - textbox "Start" [ref=e77]:
+                      - /placeholder: Search start road or landmark
+                - button "Swap" [disabled] [ref=e79]:
+                  - img [ref=e80]
+                  - text: Swap
+                - generic [ref=e84]:
+                  - generic [ref=e85]: Destination
+                  - generic [ref=e86]:
+                    - img [ref=e87]
+                    - textbox "Destination" [ref=e90]:
+                      - /placeholder: Search destination road
+                - generic [ref=e91]:
+                  - button "Directions" [disabled] [ref=e92]:
+                    - img [ref=e93]
+                    - text: Directions
+                  - button "Clear" [ref=e95] [cursor=pointer]:
+                    - img [ref=e96]
+                    - text: Clear
+              - generic [ref=e99]: Search and select start and destination points to calculate a real driving corridor for road survey planning.
+            - generic [ref=e100]:
+              - generic [ref=e101]:
+                - img [ref=e102]
+                - heading "Filters" [level=2] [ref=e104]
+              - generic [ref=e105]:
+                - generic [ref=e106]:
+                  - generic [ref=e107]: Survey
+                  - combobox "Survey" [ref=e108]:
+                    - option "No surveys yet" [selected]
+                - generic [ref=e109]:
+                  - generic [ref=e110]: Defect type
+                  - combobox "Defect type" [ref=e111]:
+                    - option "All defect types" [selected]
+                - generic [ref=e112]:
+                  - generic [ref=e113]: Severity
+                  - generic [ref=e114]:
+                    - generic [ref=e115]:
+                      - checkbox "high" [checked] [ref=e116]
+                      - generic [ref=e118]: high
+                    - generic [ref=e119]:
+                      - checkbox "medium" [checked] [ref=e120]
+                      - generic [ref=e122]: medium
+                    - generic [ref=e123]:
+                      - checkbox "low" [checked] [ref=e124]
+                      - generic [ref=e126]: low
+                - generic [ref=e127]:
+                  - generic [ref=e128]: Status
+                  - combobox "Status" [ref=e129]:
+                    - option "All statuses" [selected]
+                    - option "New"
+                    - option "Verified"
+                    - option "Assigned"
+                    - option "In Progress"
+                    - option "Repaired"
+                    - option "Closed"
+                - generic [ref=e130]:
+                  - generic [ref=e131]: Ward
+                  - combobox "Ward" [ref=e132]:
+                    - option "All wards" [selected]
+                - button "Clear Filters" [ref=e133] [cursor=pointer]
+          - generic [ref=e134]:
+            - generic [ref=e135]:
+              - generic [ref=e137]:
+                - paragraph [ref=e138]: Operational Map
+                - heading "Survey route and defects" [level=2] [ref=e139]
+              - generic [ref=e143]:
+                - button "Zoom in" [ref=e144] [cursor=pointer]: +
+                - button "Zoom out" [ref=e145] [cursor=pointer]: −
+            - generic [ref=e146]:
+              - generic [ref=e147]:
+                - generic [ref=e148]:
+                  - paragraph [ref=e149]: Detected Along Route
+                  - heading "Showing 0 defects" [level=2] [ref=e150]
+                - paragraph [ref=e151]: Sorted by captured time
+              - generic [ref=e152]:
+                - img [ref=e153]
+                - heading "No defects match this view" [level=3] [ref=e156]
+                - paragraph [ref=e157]: Use directions to plan a route now, or load a completed survey to inspect mapped AI findings.
+          - generic [ref=e160]:
+            - heading "No defect selected" [level=3] [ref=e161]
+            - paragraph [ref=e162]: Pick a marker or defect row to inspect evidence and workflow state.

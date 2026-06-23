@@ -1,0 +1,271 @@
+- generic [ref=e4]:
+  - complementary [ref=e5]:
+    - generic [ref=e6]:
+      - img [ref=e8]
+      - generic [ref=e12]:
+        - paragraph [ref=e13]: RoadWatch AI
+        - paragraph [ref=e14]: Municipal road intelligence
+    - navigation [ref=e15]:
+      - link "Dashboard" [ref=e16] [cursor=pointer]:
+        - /url: /
+        - img [ref=e17]
+        - text: Dashboard
+      - link "Upload Survey" [ref=e19] [cursor=pointer]:
+        - /url: /upload
+        - img [ref=e20]
+        - text: Upload Survey
+      - link "Map View" [ref=e23] [cursor=pointer]:
+        - /url: /map
+        - img [ref=e24]
+        - text: Map View
+      - link "Defects" [ref=e26] [cursor=pointer]:
+        - /url: /defects
+        - img [ref=e27]
+        - text: Defects
+      - link "Reports" [ref=e29] [cursor=pointer]:
+        - /url: /reports
+        - img [ref=e30]
+        - text: Reports
+      - link "Repair Tasks" [ref=e33] [cursor=pointer]:
+        - /url: /repair-tasks
+        - img [ref=e34]
+        - text: Repair Tasks
+    - generic [ref=e36]:
+      - paragraph [ref=e37]: Deployment
+      - paragraph [ref=e38]: City of Riverton
+      - paragraph [ref=e39]: Public Works Admin
+    - generic [ref=e40]:
+      - generic [ref=e41]: AK
+      - generic [ref=e42]:
+        - paragraph [ref=e43]: Aarav Nair
+        - paragraph [ref=e44]: Road Inspector Lead
+      - img [ref=e45]
+  - generic [ref=e47]:
+    - banner [ref=e48]:
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - img [ref=e52]
+          - generic [ref=e54]: May 12 - May 18, 2025
+        - button "3" [ref=e55] [cursor=pointer]:
+          - img [ref=e56]
+          - generic [ref=e59]: "3"
+        - button [ref=e60] [cursor=pointer]:
+          - img [ref=e61]
+    - main [ref=e64]:
+      - generic [ref=e65]:
+        - generic [ref=e67]:
+          - heading "Dashboard" [level=1] [ref=e68]
+          - paragraph [ref=e69]: Monitor defect volume, repair urgency, and the latest completed survey runs from one operations overview.
+        - generic [ref=e70]:
+          - article [ref=e71]:
+            - img [ref=e73]
+            - generic [ref=e75]:
+              - paragraph [ref=e76]: Total Surveys
+              - paragraph [ref=e77]: "2"
+          - article [ref=e78]:
+            - img [ref=e80]
+            - generic [ref=e82]:
+              - paragraph [ref=e83]: Total Defects
+              - paragraph [ref=e84]: "50"
+          - article [ref=e85]:
+            - img [ref=e87]
+            - generic [ref=e89]:
+              - paragraph [ref=e90]: High Priority
+              - paragraph [ref=e91]: "16"
+          - article [ref=e92]:
+            - img [ref=e94]
+            - generic [ref=e96]:
+              - paragraph [ref=e97]: Pending Repairs
+              - paragraph [ref=e98]: "34"
+        - generic [ref=e99]:
+          - article [ref=e100]:
+            - generic [ref=e101]:
+              - heading "Defects by Type" [level=2] [ref=e102]
+              - button "View all" [ref=e103] [cursor=pointer]
+            - generic [ref=e104]:
+              - generic [ref=e105]:
+                - img [ref=e363]:
+                  - generic [ref=e372]:
+                    - img [ref=e374]
+                    - img [ref=e376]
+                    - img [ref=e378]
+                    - img [ref=e380]
+                    - img [ref=e382]
+                    - img [ref=e384]
+                    - img [ref=e386]
+                    - img [ref=e388]
+                - generic:
+                  - paragraph: "50"
+                  - paragraph: Total
+              - generic [ref=e109]:
+                - generic [ref=e142]:
+                  - paragraph [ref=e145]: alligator_crack
+                  - generic [ref=e146]:
+                    - paragraph [ref=e147]: "7"
+                    - paragraph [ref=e148]: 14%
+                - generic [ref=e149]:
+                  - paragraph [ref=e152]: damaged_manhole
+                  - generic [ref=e153]:
+                    - paragraph [ref=e154]: "6"
+                    - paragraph [ref=e155]: 12%
+                - generic [ref=e156]:
+                  - paragraph [ref=e159]: faded_marking
+                  - generic [ref=e160]:
+                    - paragraph [ref=e161]: "6"
+                    - paragraph [ref=e162]: 12%
+                - generic [ref=e163]:
+                  - paragraph [ref=e166]: failed_patch
+                  - generic [ref=e167]:
+                    - paragraph [ref=e168]: "6"
+                    - paragraph [ref=e169]: 12%
+                - generic [ref=e170]:
+                  - paragraph [ref=e173]: longitudinal_crack
+                  - generic [ref=e174]:
+                    - paragraph [ref=e175]: "6"
+                    - paragraph [ref=e176]: 12%
+                - generic [ref=e177]:
+                  - paragraph [ref=e180]: pothole
+                  - generic [ref=e181]:
+                    - paragraph [ref=e182]: "7"
+                    - paragraph [ref=e183]: 14%
+                - generic [ref=e184]:
+                  - paragraph [ref=e187]: transverse_crack
+                  - generic [ref=e188]:
+                    - paragraph [ref=e189]: "6"
+                    - paragraph [ref=e190]: 12%
+                - generic [ref=e191]:
+                  - paragraph [ref=e194]: waterlogging
+                  - generic [ref=e195]:
+                    - paragraph [ref=e196]: "6"
+                    - paragraph [ref=e197]: 12%
+          - article [ref=e110]:
+            - generic [ref=e111]:
+              - heading "Severity Mix" [level=2] [ref=e112]
+              - button "View all" [ref=e113] [cursor=pointer]
+            - generic [ref=e114]:
+              - generic [ref=e115]:
+                - img [ref=e118]:
+                  - generic [ref=e364]:
+                    - img [ref=e366]
+                    - img [ref=e368]
+                    - img [ref=e370]
+                - generic:
+                  - paragraph: "50"
+                  - paragraph: Total
+              - generic [ref=e119]:
+                - generic [ref=e206]:
+                  - paragraph [ref=e209]: high
+                  - generic [ref=e210]:
+                    - paragraph [ref=e211]: "16"
+                    - paragraph [ref=e212]: 32%
+                - generic [ref=e213]:
+                  - paragraph [ref=e216]: low
+                  - generic [ref=e217]:
+                    - paragraph [ref=e218]: "25"
+                    - paragraph [ref=e219]: 50%
+                - generic [ref=e220]:
+                  - paragraph [ref=e223]: medium
+                  - generic [ref=e224]:
+                    - paragraph [ref=e225]: "9"
+                    - paragraph [ref=e226]: 18%
+          - generic [ref=e120]:
+            - generic [ref=e121]:
+              - generic [ref=e122]:
+                - paragraph [ref=e123]: Route Preview
+                - heading "Map View" [level=2] [ref=e124]
+              - paragraph [ref=e125]: Riverside Connector Inspection
+            - generic [ref=e128]:
+              - generic:
+                - generic:
+                  - img
+                - generic:
+                  - button [ref=e228] [cursor=pointer]
+                  - button [ref=e230] [cursor=pointer]
+                  - button [ref=e232] [cursor=pointer]
+                  - button [ref=e234] [cursor=pointer]
+                  - button [ref=e236] [cursor=pointer]
+                  - button [ref=e238] [cursor=pointer]
+                  - button [ref=e240] [cursor=pointer]
+                  - button [ref=e242] [cursor=pointer]
+                  - button [ref=e244] [cursor=pointer]
+                  - button [ref=e246] [cursor=pointer]
+                  - button [ref=e248] [cursor=pointer]
+                  - button [ref=e250] [cursor=pointer]
+                  - button [ref=e252] [cursor=pointer]
+                  - button [ref=e254] [cursor=pointer]
+                  - button [ref=e256] [cursor=pointer]
+                  - button [ref=e258] [cursor=pointer]
+                  - button [ref=e260] [cursor=pointer]
+                  - button [ref=e262] [cursor=pointer]
+                  - button [ref=e264] [cursor=pointer]
+                  - button [ref=e266] [cursor=pointer]
+                  - button [ref=e268] [cursor=pointer]
+                  - button [ref=e270] [cursor=pointer]
+                  - button [ref=e272] [cursor=pointer]
+                  - button [ref=e274] [cursor=pointer]
+                  - button [ref=e276] [cursor=pointer]
+                  - button [ref=e278] [cursor=pointer]
+                  - button [ref=e280] [cursor=pointer]
+                  - button [ref=e282] [cursor=pointer]
+                  - button [ref=e284] [cursor=pointer]
+                  - button [ref=e286] [cursor=pointer]
+                  - button [ref=e288] [cursor=pointer]
+                  - button [ref=e290] [cursor=pointer]
+                  - button [ref=e292] [cursor=pointer]
+                  - button [ref=e294] [cursor=pointer]
+                  - button [ref=e296] [cursor=pointer]
+                  - button [ref=e298] [cursor=pointer]
+                  - button [ref=e300] [cursor=pointer]
+                  - button [ref=e302] [cursor=pointer]
+                  - button [ref=e304] [cursor=pointer]
+                  - button [ref=e306] [cursor=pointer]
+                  - button [ref=e308] [cursor=pointer]
+                  - button [ref=e310] [cursor=pointer]
+                  - button [ref=e312] [cursor=pointer]
+                  - button [ref=e314] [cursor=pointer]
+                  - button [ref=e316] [cursor=pointer]
+                  - button [ref=e318] [cursor=pointer]
+                  - button [ref=e320] [cursor=pointer]
+                  - button [ref=e322] [cursor=pointer]
+                  - button [ref=e324] [cursor=pointer]
+                  - button [ref=e326] [cursor=pointer]
+              - generic [ref=e129]:
+                - button "Zoom in" [ref=e130] [cursor=pointer]: +
+                - button "Zoom out" [ref=e131] [cursor=pointer]: −
+            - generic [ref=e132]:
+              - generic [ref=e133]: High
+              - generic [ref=e135]: Medium
+              - generic [ref=e137]: Low
+        - generic [ref=e328]:
+          - generic [ref=e329]:
+            - generic [ref=e330]:
+              - paragraph [ref=e331]: Recent Surveys
+              - heading "Latest route scans" [level=2] [ref=e332]
+            - paragraph [ref=e333]: 2 total surveys
+          - table [ref=e335]:
+            - rowgroup [ref=e336]:
+              - row "Survey Date Frames Defects Status" [ref=e337]:
+                - columnheader "Survey" [ref=e338]
+                - columnheader "Date" [ref=e339]
+                - columnheader "Frames" [ref=e340]
+                - columnheader "Defects" [ref=e341]
+                - columnheader "Status" [ref=e342]
+            - rowgroup [ref=e343]:
+              - row "Riverside Connector Inspection Seeded demonstration survey route for RoadWatch AI. Jun 19, 2026 25 25 completed" [ref=e344]:
+                - cell "Riverside Connector Inspection Seeded demonstration survey route for RoadWatch AI." [ref=e345]:
+                  - paragraph [ref=e346]: Riverside Connector Inspection
+                  - paragraph [ref=e347]: Seeded demonstration survey route for RoadWatch AI.
+                - cell "Jun 19, 2026" [ref=e348]
+                - cell "25" [ref=e349]
+                - cell "25" [ref=e350]
+                - cell "completed" [ref=e351]:
+                  - generic [ref=e352]: completed
+              - row "Pune Central Ward Sweep Seeded demonstration survey route for RoadWatch AI. Jun 18, 2026 25 25 completed" [ref=e353]:
+                - cell "Pune Central Ward Sweep Seeded demonstration survey route for RoadWatch AI." [ref=e354]:
+                  - paragraph [ref=e355]: Pune Central Ward Sweep
+                  - paragraph [ref=e356]: Seeded demonstration survey route for RoadWatch AI.
+                - cell "Jun 18, 2026" [ref=e357]
+                - cell "25" [ref=e358]
+                - cell "25" [ref=e359]
+                - cell "completed" [ref=e360]:
+                  - generic [ref=e361]: completed
